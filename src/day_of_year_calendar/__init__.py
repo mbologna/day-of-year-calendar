@@ -13,11 +13,12 @@ from __future__ import annotations
 import calendar
 import datetime as dt
 import zoneinfo
+from dataclasses import dataclass
 
 DEFAULT_TIMEZONE = "Europe/Rome"
 WINDOW_DAYS = 400
 PAST_DAYS = 30
-UPDATE_INTERVAL = 86400  # 24 hours, the refresh hint in the feed
+REFRESH_HOURS = 24  # the refresh hint in the feed
 
 CALENDAR_TITLE = "📅 Day of Year"
 CALENDAR_DESC = (
@@ -66,40 +67,51 @@ def format_description(text: str) -> str:
     return fold_line("DESCRIPTION:" + escape_text(text))
 
 
-def is_leap_year(year: int) -> bool:
-    return (year % 4 == 0 and year % 100 != 0) or year % 400 == 0
-
-
 def year_percent(day_of_year: int, total_days: int) -> int:
     """Share of the year completed by the end of day_of_year, rounded down
     so that 100% only ever appears on the last day."""
     return day_of_year * 100 // total_days
 
 
-def day_stats(day: dt.date) -> dict[str, int]:
-    """Everything the event strings need to know about day."""
+@dataclass(frozen=True)
+class DayStats:
+    """Everything the event strings need to know about a day."""
+
+    day: int  # day of the year, from 1
+    total: int  # days in the year
+    percent: int
+    left: int  # days left in the year after this one
+    week: int  # ISO week
+    week_year: int  # ISO week-numbering year
+    year: int
+    quarter: int
+    quarter_day: int
+    quarter_total: int
+
+
+def day_stats(day: dt.date) -> DayStats:
     year = day.year
     day_of_year = day.timetuple().tm_yday
-    total = 366 if is_leap_year(year) else 365
+    total = 366 if calendar.isleap(year) else 365
 
     quarter = (day.month - 1) // 3 + 1
     first_month = (quarter - 1) * 3 + 1
-    quarter_start = dt.date(year, first_month, 1).timetuple().tm_yday
+    quarter_start = dt.date(year, first_month, 1)
     quarter_total = sum(calendar.monthrange(year, m)[1] for m in range(first_month, first_month + 3))
     iso_year, iso_week, _ = day.isocalendar()
 
-    return {
-        "day": day_of_year,
-        "total": total,
-        "percent": year_percent(day_of_year, total),
-        "left": total - day_of_year,
-        "week": iso_week,
-        "weekYear": iso_year,
-        "year": year,
-        "quarter": quarter,
-        "quarterDay": day_of_year - quarter_start + 1,
-        "quarterTotal": quarter_total,
-    }
+    return DayStats(
+        day=day_of_year,
+        total=total,
+        percent=year_percent(day_of_year, total),
+        left=total - day_of_year,
+        week=iso_week,
+        week_year=iso_year,
+        year=year,
+        quarter=quarter,
+        quarter_day=(day - quarter_start).days + 1,
+        quarter_total=quarter_total,
+    )
 
 
 def event_summary(day_of_year: int, total_days: int, percent: int) -> str:
@@ -145,9 +157,9 @@ def milestone(day_of_year: int, total_days: int, year: int) -> str | None:
     return None
 
 
-def event_description(d: dict[str, int]) -> str:
-    """The DESCRIPTION shown in event detail views, one fact per line, from a
-    day_stats() dict. Example (2 July 2026):
+def event_description(d: DayStats) -> str:
+    """The DESCRIPTION shown in event detail views, one fact per line.
+    Example (2 July 2026):
 
         Halfway through 2026
         Day 183 of 365
@@ -160,20 +172,20 @@ def event_description(d: dict[str, int]) -> str:
     week line names its ISO year only when it differs from the calendar year,
     e.g. "Week 53 of 2026" on 1 January 2027.
     """
-    if d["left"] == 0:
-        left = f"Last day of {d['year']}"
-    elif d["left"] == 1:
-        left = f"1 day left in {d['year']}"
+    if d.left == 0:
+        left = f"Last day of {d.year}"
+    elif d.left == 1:
+        left = f"1 day left in {d.year}"
     else:
-        left = f"{d['left']} days left in {d['year']}"
-    week = f"Week {d['week']}" if d["weekYear"] == d["year"] else f"Week {d['week']} of {d['weekYear']}"
+        left = f"{d.left} days left in {d.year}"
+    week = f"Week {d.week}" if d.week_year == d.year else f"Week {d.week} of {d.week_year}"
 
     lines = [
-        milestone(d["day"], d["total"], d["year"]),
-        f"Day {d['day']} of {d['total']}",
-        f"{progress_bar(d['percent'])} {d['percent']}%",
+        milestone(d.day, d.total, d.year),
+        f"Day {d.day} of {d.total}",
+        f"{progress_bar(d.percent)} {d.percent}%",
         left,
-        f"Q{d['quarter']} · day {d['quarterDay']} of {d['quarterTotal']}",
+        f"Q{d.quarter} · day {d.quarter_day} of {d.quarter_total}",
         week,
     ]
     return "\n".join(line for line in lines if line)
@@ -190,7 +202,6 @@ def feed_window(today: dt.date) -> tuple[dt.date, dt.date]:
 def render_calendar(today: dt.date, now: dt.datetime, timezone: str = DEFAULT_TIMEZONE) -> str:
     """The whole feed for the window around today. now (timezone-aware) is
     the generation time, written as every event's DTSTAMP."""
-    ttl_hours = UPDATE_INTERVAL // 3600
     dtstamp = now.astimezone(dt.UTC).strftime("%Y%m%dT%H%M%SZ")
     out = [
         "BEGIN:VCALENDAR\r\n",
@@ -201,8 +212,8 @@ def render_calendar(today: dt.date, now: dt.datetime, timezone: str = DEFAULT_TI
         fold_line("X-WR-CALNAME:" + escape_text(CALENDAR_TITLE)),
         fold_line("X-WR-CALDESC:" + escape_text(CALENDAR_DESC)),
         f"X-WR-TIMEZONE:{timezone}\r\n",
-        f"X-PUBLISHED-TTL:PT{ttl_hours}H\r\n",
-        f"REFRESH-INTERVAL;VALUE=DURATION:PT{ttl_hours}H\r\n",
+        f"X-PUBLISHED-TTL:PT{REFRESH_HOURS}H\r\n",
+        f"REFRESH-INTERVAL;VALUE=DURATION:PT{REFRESH_HOURS}H\r\n",
     ]
 
     current, end = feed_window(today)
@@ -216,7 +227,7 @@ def render_calendar(today: dt.date, now: dt.datetime, timezone: str = DEFAULT_TI
             f"DTSTAMP:{dtstamp}\r\n",
             f"DTSTART;VALUE=DATE:{date_str}\r\n",
             f"DTEND;VALUE=DATE:{(current + one_day).strftime('%Y%m%d')}\r\n",
-            f"SUMMARY:{event_summary(d['day'], d['total'], d['percent'])}\r\n",
+            f"SUMMARY:{event_summary(d.day, d.total, d.percent)}\r\n",
             format_description(event_description(d)),
             "TRANSP:TRANSPARENT\r\n",
             "END:VEVENT\r\n",

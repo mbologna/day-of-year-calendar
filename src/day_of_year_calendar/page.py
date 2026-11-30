@@ -156,7 +156,7 @@ def render_page(today: dt.date, ics_url: str) -> str:
     """The subscription page, with today's event as the preview."""
     d = day_stats(today)
     return TEMPLATE.format(
-        summary=escape(event_summary(d["day"], d["total"], d["percent"])),
+        summary=escape(event_summary(d.day, d.total, d.percent)),
         description=escape(event_description(d)),
         ics_url=escape(ics_url),
         webcal_url=escape(webcal_url(ics_url)),
