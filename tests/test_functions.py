@@ -1,9 +1,4 @@
-"""Ported from the PHP v1.1.0 tests/FunctionsTest.php, one test per PHP test.
-
-The PHP token and text-sanitising helpers have no counterpart any more (the
-feed is public and takes no label): their tests became tests of what replaced
-them, "today" in Europe/Rome and the remaining RFC 5545 escaping rules.
-"""
+"""The functions that compute and format each day's event."""
 
 import datetime as dt
 
@@ -47,7 +42,7 @@ def test_is_leap_year(year, expected):
     assert is_leap_year(year) is expected
 
 
-# ── today_in (replaces doy_verify_token) ─────────────────────────────────────
+# ── today_in ─────────────────────────────────────────────────────────────────
 
 
 def test_today_in_rome_at_noon_utc_is_the_same_date():
@@ -83,7 +78,7 @@ def test_sanitize_timezone_falls_back_on_empty():
     assert sanitize_timezone("") == "Europe/Rome"
 
 
-# ── escape_text (replaces doy_sanitize_text) ─────────────────────────────────
+# ── escape_text ──────────────────────────────────────────────────────────────
 
 
 def test_escape_text_doubles_backslash():
