@@ -99,7 +99,7 @@ TEMPLATE = """<!DOCTYPE html>
 
     <div class="info-box">
         Adds an all-day event to every day showing how far through the year it is.
-        Today&rsquo;s event reads:
+        On {built}, for example, it reads:
         <div class="preview">
             <div class="preview-summary">{summary}</div>
             <div class="preview-description">{description}</div>
@@ -115,8 +115,7 @@ TEMPLATE = """<!DOCTYPE html>
     <div class="url-display" id="sub-url">{ics_url}</div>
     <button class="copy-button" onclick="copyLink(this)">Copy link</button>
 
-    <p class="footer">Preview as of {built}. The feed is rebuilt every week and always runs
-    at least a year ahead.</p>
+    <p class="footer">The feed is rebuilt every week and always runs at least a year ahead.</p>
 </div>
 <script>
 // Copy the subscription link. Where the Clipboard API is missing or refused
@@ -153,7 +152,7 @@ def webcal_url(ics_url: str) -> str:
 
 
 def render_page(today: dt.date, ics_url: str) -> str:
-    """The subscription page, with today's event as the preview."""
+    """The subscription page, with the build day's event as an example."""
     d = day_stats(today)
     return TEMPLATE.format(
         summary=escape(event_summary(d.day, d.total, d.percent)),

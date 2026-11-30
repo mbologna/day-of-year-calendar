@@ -40,7 +40,7 @@ The files are published on GitHub Pages and served at `day-of-year-calendar.mich
 
 The feed is a static file. Each event depends only on its own date, so a file built once a week serves the same events a per-request server would.
 
-A Python script (standard library only) writes `day-of-year.ics` and `index.html`, the subscription page with a preview of the day's event. The feed starts on 1 January of the current year (or 30 days back, if that is earlier) and runs 400 days ahead. "Today" is the current date in Europe/Rome.
+A Python script (standard library only) writes `day-of-year.ics` and `index.html`, the subscription page, with the build day's event as an example. The feed starts on 1 January of the current year (or 30 days back, if that is earlier) and runs 400 days ahead. "Today" is the current date in Europe/Rome.
 
 The [CI workflow](.github/workflows/ci.yml) runs the tests, then builds and deploys both files to GitHub Pages:
 
