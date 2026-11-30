@@ -52,8 +52,6 @@ After deploying, the workflow fetches the published feed and fails if its `DTSTA
 
 The feed tells calendar apps to refresh every 24 hours (`REFRESH-INTERVAL`, `X-PUBLISHED-TTL`).
 
-Version 1 was a PHP app on Cloud Run behind an access token. Version 2 generates the same events: the tests compare its output with the PHP app's, byte for byte except `DTSTAMP`. The token, the `zone` and `location` parameters and the `?health` endpoint are gone.
-
 ## Run it yourself
 
 The script needs Python 3.15 or later (uv, below, downloads it if the machine has none), no other packages and no network access. [uv](https://docs.astral.sh/uv/) runs it straight from this repository:
