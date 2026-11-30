@@ -1,8 +1,8 @@
 # Local checks before each commit (CI runs ruff and the tests again).
 # Install once: pre-commit install
 
-# Golden feeds from the PHP app: their CRLF line endings and final bytes are
-# the expected output, so no hook may rewrite them.
+# Golden feeds: their CRLF line endings and final bytes are the expected
+# output, so no hook may rewrite them.
 exclude: ^tests/fixtures/
 
 repos:

@@ -8,12 +8,21 @@ import re
 import sys
 import urllib.error
 import urllib.request
+import zoneinfo
 from pathlib import Path
 
-from . import DEFAULT_TIMEZONE, ICS_NAME, PAGE_URL, render_calendar, sanitize_timezone, today_in
+from . import DEFAULT_TIMEZONE, ICS_NAME, PAGE_URL, render_calendar, today_in
 from .page import render_page
 
 DTSTAMP_RE = re.compile(rb"^DTSTAMP:(\d{8}T\d{6}Z)\r?$", re.MULTILINE)
+
+
+def timezone_name(value: str) -> str:
+    """An IANA timezone name, exactly as listed (a case-insensitive filesystem
+    would otherwise accept "europe/rome")."""
+    if value not in zoneinfo.available_timezones():
+        raise argparse.ArgumentTypeError(f"unknown timezone {value!r}, e.g. Europe/Rome")
+    return value
 
 
 def build(output_dir: Path, today: dt.date, now: dt.datetime, page_url: str, timezone: str) -> None:
@@ -52,7 +61,9 @@ def main(argv: list[str] | None = None) -> int:
     b = sub.add_parser("build", help="write day-of-year.ics and index.html")
     b.add_argument("--output-dir", type=Path, default=Path("public"))
     b.add_argument("--today", type=dt.date.fromisoformat, help="build as if today were this date (YYYY-MM-DD)")
-    b.add_argument("--timezone", default=DEFAULT_TIMEZONE, help="the timezone that decides which day is today")
+    b.add_argument(
+        "--timezone", type=timezone_name, default=DEFAULT_TIMEZONE, help="the timezone that decides which day is today"
+    )
     b.add_argument("--page-url", default=PAGE_URL, help="where the site is published")
 
     c = sub.add_parser("check", help="fail when the published feed is older than --max-age-days")
@@ -63,10 +74,9 @@ def main(argv: list[str] | None = None) -> int:
     now = dt.datetime.now(dt.UTC)
 
     if args.command == "build":
-        timezone = sanitize_timezone(args.timezone)
-        today = args.today or today_in(timezone, now)
-        build(args.output_dir, today, now, args.page_url, timezone)
-        print(f"built {args.output_dir / ICS_NAME} and index.html for {today.isoformat()} ({timezone})")
+        today = args.today or today_in(args.timezone, now)
+        build(args.output_dir, today, now, args.page_url, args.timezone)
+        print(f"built {args.output_dir / ICS_NAME} and index.html for {today.isoformat()} ({args.timezone})")
         return 0
 
     req = urllib.request.Request(args.url, headers={"User-Agent": "day-of-year-calendar-check"})

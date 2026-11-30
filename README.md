@@ -40,7 +40,7 @@ The files are published on GitHub Pages and served at `day-of-year-calendar.mich
 
 The feed is a static file. Each event depends only on its own date, so a file built once a week serves the same events a per-request server would.
 
-A Python script (standard library only) writes `day-of-year.ics` and `index.html`, the subscription page with a preview of the day's event. The feed starts on 1 January of the current year (or 30 days back, if that is earlier) and runs 400 days ahead. "Today" is the current date in Europe/Rome.
+A Python script (standard library only) writes `day-of-year.ics` and `index.html`, the subscription page, with the build day's event as an example. The feed starts on 1 January of the current year (or 30 days back, if that is earlier) and runs 400 days ahead. "Today" is the current date in Europe/Rome.
 
 The [CI workflow](.github/workflows/ci.yml) runs the tests, then builds and deploys both files to GitHub Pages:
 
@@ -51,8 +51,6 @@ The [CI workflow](.github/workflows/ci.yml) runs the tests, then builds and depl
 After deploying, the workflow fetches the published feed and fails if its `DTSTAMP` (the build time) is more than 8 days old. GitHub disables a public repo's scheduled workflows after 60 days without activity. Renovate's commits keep this one active. A disabled schedule runs nothing, so nothing fails either: if that ever happens, re-enable the workflow from the Actions tab.
 
 The feed tells calendar apps to refresh every 24 hours (`REFRESH-INTERVAL`, `X-PUBLISHED-TTL`).
-
-Version 1 was a PHP app on Cloud Run behind an access token. Version 2 generates the same events: the tests compare its output with the PHP app's, byte for byte except `DTSTAMP`. The token, the `zone` and `location` parameters and the `?health` endpoint are gone.
 
 ## Run it yourself
 
@@ -67,7 +65,7 @@ From a clone, `uv run day-of-year-calendar build --output-dir public --page-url 
 
 - `--output-dir`: where to write `day-of-year.ics` and `index.html` (default `public`);
 - `--page-url`: the URL the folder is served from. The subscription page builds its feed links from it, and the default is this site's address;
-- `--timezone`: the timezone that decides which day is "today" (default `Europe/Rome`; an unknown name falls back to it);
+- `--timezone`: the timezone that decides which day is "today" (default `Europe/Rome`; an unknown name is an error);
 - `--today YYYY-MM-DD`: build as if today were that date.
 
 Serve the folder with any static web server, such as nginx, Caddy or `python3 -m http.server`. Each build runs 400 days ahead of its own date, so rebuild at least once a week, as the published site does, to keep the feed at least 393 days ahead:
@@ -93,7 +91,7 @@ uv run day-of-year-calendar build --output-dir public --today 2027-01-01
 uv run day-of-year-calendar check --max-age-days 8
 ```
 
-`tests/test_golden.py` compares the feed with `tests/fixtures/php-v1.1.0/`, the output of the PHP v1.1.0 app for eight fixed dates (leap day, year ends, the halfway day, the DST change night, and UTC evenings that are already the next day in Rome).
+`tests/test_golden.py` compares the whole feed, byte for byte, with `tests/fixtures/golden/` for eight fixed dates (leap day, year ends, the halfway day, the DST change night, and UTC evenings that are already the next day in Rome). After an intended change to the feed, `UPDATE_GOLDEN=1 uv run pytest tests/test_golden.py` regenerates them; review the diff before committing.
 
 Dependencies resolve only to releases at least 7 days old (`exclude-newer` in `pyproject.toml`). The script itself needs none.
 

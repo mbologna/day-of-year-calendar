@@ -1,53 +1,46 @@
-"""Ported from the PHP v1.1.0 tests/FunctionsTest.php, one test per PHP test.
-
-The PHP token and text-sanitising helpers have no counterpart any more (the
-feed is public and takes no label): their tests became tests of what replaced
-them, "today" in Europe/Rome and the remaining RFC 5545 escaping rules.
-"""
+"""The functions that compute and format each day's event."""
 
 import datetime as dt
 
 import pytest
 
 from day_of_year_calendar import (
+    DayStats,
     day_stats,
     escape_text,
     event_description,
     event_summary,
     fold_line,
     format_description,
-    is_leap_year,
     milestone,
     progress_bar,
-    sanitize_timezone,
     today_in,
     year_percent,
 )
 
 
-def stats_for(date: str) -> dict[str, int]:
+def stats_for(date: str) -> DayStats:
     return day_stats(dt.date.fromisoformat(date))
 
 
-# ── is_leap_year ─────────────────────────────────────────────────────────────
+# ── year length ──────────────────────────────────────────────────────────────
 
 
 @pytest.mark.parametrize(
     ("year", "expected"),
     [
-        pytest.param(2024, True, id="divisible by 4"),
-        pytest.param(2000, True, id="divisible by 400"),
-        pytest.param(1900, False, id="divisible by 100 not 400"),
-        pytest.param(2100, False, id="divisible by 100 not 400 (2100)"),
-        pytest.param(2023, False, id="not divisible by 4"),
-        pytest.param(2025, False, id="common year"),
+        pytest.param(2024, 366, id="divisible by 4"),
+        pytest.param(2000, 366, id="divisible by 400"),
+        pytest.param(1900, 365, id="divisible by 100 not 400"),
+        pytest.param(2100, 365, id="divisible by 100 not 400 (2100)"),
+        pytest.param(2023, 365, id="not divisible by 4"),
     ],
 )
-def test_is_leap_year(year, expected):
-    assert is_leap_year(year) is expected
+def test_day_stats_year_length(year, expected):
+    assert day_stats(dt.date(year, 12, 31)).total == expected
 
 
-# ── today_in (replaces doy_verify_token) ─────────────────────────────────────
+# ── today_in ─────────────────────────────────────────────────────────────────
 
 
 def test_today_in_rome_at_noon_utc_is_the_same_date():
@@ -64,26 +57,7 @@ def test_today_in_rome_follows_summer_time():
     assert today_in("Europe/Rome", dt.datetime(2026, 1, 1, 22, 30, tzinfo=dt.UTC)) == dt.date(2026, 1, 1)
 
 
-# ── sanitize_timezone ────────────────────────────────────────────────────────
-
-
-def test_sanitize_timezone_accepts_valid_zone():
-    assert sanitize_timezone("America/New_York") == "America/New_York"
-
-
-def test_sanitize_timezone_accepts_europe_rome():
-    assert sanitize_timezone("Europe/Rome") == "Europe/Rome"
-
-
-def test_sanitize_timezone_falls_back_on_invalid():
-    assert sanitize_timezone("Not/ATimezone") == "Europe/Rome"
-
-
-def test_sanitize_timezone_falls_back_on_empty():
-    assert sanitize_timezone("") == "Europe/Rome"
-
-
-# ── escape_text (replaces doy_sanitize_text) ─────────────────────────────────
+# ── escape_text ──────────────────────────────────────────────────────────────
 
 
 def test_escape_text_doubles_backslash():
@@ -184,10 +158,10 @@ def test_year_percent(day, total, expected):
 
 def test_day_stats_uses_iso_week_year():
     stats = stats_for("2027-01-01")
-    assert stats["day"] == 1
-    assert stats["week"] == 53
-    assert stats["weekYear"] == 2026
-    assert stats["year"] == 2027
+    assert stats.day == 1
+    assert stats.week == 53
+    assert stats.week_year == 2026
+    assert stats.year == 2027
 
 
 @pytest.mark.parametrize(
@@ -202,9 +176,9 @@ def test_day_stats_uses_iso_week_year():
 )
 def test_day_stats_quarter(date, quarter, quarter_day, quarter_total):
     stats = stats_for(date)
-    assert stats["quarter"] == quarter
-    assert stats["quarterDay"] == quarter_day
-    assert stats["quarterTotal"] == quarter_total
+    assert stats.quarter == quarter
+    assert stats.quarter_day == quarter_day
+    assert stats.quarter_total == quarter_total
 
 
 # ── milestone ────────────────────────────────────────────────────────────────
@@ -237,7 +211,7 @@ def test_day_stats_quarter(date, quarter, quarter_day, quarter_total):
 )
 def test_milestone(date, expected):
     stats = stats_for(date)
-    assert milestone(stats["day"], stats["total"], stats["year"]) == expected
+    assert milestone(stats.day, stats.total, stats.year) == expected
 
 
 @pytest.mark.parametrize(
