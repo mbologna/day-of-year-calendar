@@ -65,7 +65,7 @@ From a clone, `uv run day-of-year-calendar build --output-dir public --page-url 
 
 - `--output-dir`: where to write `day-of-year.ics` and `index.html` (default `public`);
 - `--page-url`: the URL the folder is served from. The subscription page builds its feed links from it, and the default is this site's address;
-- `--timezone`: the timezone that decides which day is "today" (default `Europe/Rome`; an unknown name falls back to it);
+- `--timezone`: the timezone that decides which day is "today" (default `Europe/Rome`; an unknown name is an error);
 - `--today YYYY-MM-DD`: build as if today were that date.
 
 Serve the folder with any static web server, such as nginx, Caddy or `python3 -m http.server`. Each build runs 400 days ahead of its own date, so rebuild at least once a week, as the published site does, to keep the feed at least 393 days ahead:

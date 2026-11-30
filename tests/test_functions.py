@@ -14,7 +14,6 @@ from day_of_year_calendar import (
     is_leap_year,
     milestone,
     progress_bar,
-    sanitize_timezone,
     today_in,
     year_percent,
 )
@@ -57,25 +56,6 @@ def test_today_in_rome_follows_summer_time():
     # 22:30 UTC is 00:30 CEST in summer, but still 23:30 CET in winter.
     assert today_in("Europe/Rome", dt.datetime(2026, 7, 1, 22, 30, tzinfo=dt.UTC)) == dt.date(2026, 7, 2)
     assert today_in("Europe/Rome", dt.datetime(2026, 1, 1, 22, 30, tzinfo=dt.UTC)) == dt.date(2026, 1, 1)
-
-
-# ── sanitize_timezone ────────────────────────────────────────────────────────
-
-
-def test_sanitize_timezone_accepts_valid_zone():
-    assert sanitize_timezone("America/New_York") == "America/New_York"
-
-
-def test_sanitize_timezone_accepts_europe_rome():
-    assert sanitize_timezone("Europe/Rome") == "Europe/Rome"
-
-
-def test_sanitize_timezone_falls_back_on_invalid():
-    assert sanitize_timezone("Not/ATimezone") == "Europe/Rome"
-
-
-def test_sanitize_timezone_falls_back_on_empty():
-    assert sanitize_timezone("") == "Europe/Rome"
 
 
 # ── escape_text ──────────────────────────────────────────────────────────────

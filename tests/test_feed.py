@@ -71,9 +71,13 @@ def test_build_honours_the_timezone_option(site):
     assert "X-WR-TIMEZONE:America/New_York\r\n" in feed
 
 
-def test_build_falls_back_to_rome_on_an_unknown_timezone(site):
-    feed, _ = site("--today", "2026-05-04", "--timezone", "Not/ATimezone")
-    assert "X-WR-TIMEZONE:Europe/Rome\r\n" in feed
+@pytest.mark.parametrize("name", ["Not/ATimezone", "", "europe/rome", "../etc/passwd"])
+def test_build_rejects_an_unknown_timezone(tmp_path, capsys, name):
+    with pytest.raises(SystemExit) as exit_:
+        cli.main(["build", "--output-dir", str(tmp_path), "--timezone", name])
+    assert exit_.value.code == 2
+    assert "unknown timezone" in capsys.readouterr().err
+    assert not any(tmp_path.iterdir())
 
 
 # ── check ────────────────────────────────────────────────────────────────────

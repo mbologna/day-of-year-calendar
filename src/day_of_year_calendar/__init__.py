@@ -30,11 +30,6 @@ PAGE_URL = "https://day-of-year-calendar.michelebologna.net/"
 ICS_NAME = "day-of-year.ics"
 
 
-def sanitize_timezone(value: str) -> str:
-    """Return value if it names a known timezone, else the default one."""
-    return value if value in zoneinfo.available_timezones() else DEFAULT_TIMEZONE
-
-
 def today_in(timezone: str = DEFAULT_TIMEZONE, now: dt.datetime | None = None) -> dt.date:
     """The current date in timezone (now must be timezone-aware)."""
     now = now or dt.datetime.now(dt.UTC)
