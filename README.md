@@ -93,7 +93,7 @@ uv run day-of-year-calendar build --output-dir public --today 2027-01-01
 uv run day-of-year-calendar check --max-age-days 8
 ```
 
-`tests/test_golden.py` compares the feed with `tests/fixtures/php-v1.1.0/`, the output of the PHP v1.1.0 app for eight fixed dates (leap day, year ends, the halfway day, the DST change night, and UTC evenings that are already the next day in Rome).
+`tests/test_golden.py` compares the whole feed, byte for byte, with `tests/fixtures/golden/` for eight fixed dates (leap day, year ends, the halfway day, the DST change night, and UTC evenings that are already the next day in Rome). After an intended change to the feed, `UPDATE_GOLDEN=1 uv run pytest tests/test_golden.py` regenerates them; review the diff before committing.
 
 Dependencies resolve only to releases at least 7 days old (`exclude-newer` in `pyproject.toml`). The script itself needs none.
 
