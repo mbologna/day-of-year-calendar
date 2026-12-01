@@ -7,15 +7,21 @@ import pytest
 from day_of_year_calendar import (
     DayStats,
     day_stats,
+    dots,
     escape_text,
     event_description,
     event_summary,
     fold_line,
     format_description,
+    level_line,
     milestone,
-    progress_bar,
+    month_calendar,
+    percent_done,
+    quarter_dots,
+    quarter_week,
     today_in,
-    year_percent,
+    week_dots,
+    year_grid,
 )
 
 
@@ -110,16 +116,16 @@ def test_format_description_folded_lines_respect_75_byte_limit():
 
 
 @pytest.mark.parametrize(
-    ("day", "total", "pct", "expected"),
+    ("date", "expected"),
     [
-        pytest.param(1, 365, 0, "1/365 · 0%", id="day 1 of 365"),
-        pytest.param(124, 365, 33, "124/365 · 33%", id="day 124 of 365"),
-        pytest.param(365, 365, 100, "365/365 · 100%", id="day 365 of 365"),
-        pytest.param(200, 366, 55, "200/366 · 55%", id="leap year"),
+        pytest.param("2026-01-01", "W1, Day 1, 0%", id="first day"),
+        pytest.param("2026-05-04", "W19, Day 124, 33%", id="ordinary day"),
+        pytest.param("2026-12-31", "W53, Day 365, 100%", id="last day"),
+        pytest.param("2027-01-01", "W53, Day 1, 0%", id="week of the previous ISO year"),
     ],
 )
-def test_event_summary_format(day, total, pct, expected):
-    assert event_summary(day, total, pct) == expected
+def test_event_summary_format(date, expected):
+    assert event_summary(stats_for(date)) == expected
 
 
 # ── escape_text / fold_line ──────────────────────────────────────────────────
@@ -136,7 +142,7 @@ def test_fold_line_does_not_split_multibyte_characters():
         line.decode("utf-8")  # raises on a split character
 
 
-# ── year_percent ─────────────────────────────────────────────────────────────
+# ── percent_done ─────────────────────────────────────────────────────────────
 
 
 @pytest.mark.parametrize(
@@ -149,8 +155,8 @@ def test_fold_line_does_not_split_multibyte_characters():
         pytest.param(366, 366, 100, id="leap year last day"),
     ],
 )
-def test_year_percent(day, total, expected):
-    assert year_percent(day, total) == expected
+def test_percent_done(day, total, expected):
+    assert percent_done(day, total) == expected
 
 
 # ── day_stats ────────────────────────────────────────────────────────────────
@@ -202,11 +208,8 @@ def test_day_stats_quarter(date, quarter, quarter_day, quarter_total):
         pytest.param("2026-09-22", None, id="100 days left"),
         pytest.param("2026-09-23", "Final 100 days of 2026", id="final 100 days"),
         pytest.param("2028-09-23", "Final 100 days of 2028", id="final 100 days, leap"),
-        pytest.param("2026-03-31", "Last day of Q1", id="end of Q1"),
-        pytest.param("2028-03-31", "Last day of Q1", id="end of Q1, leap"),
-        pytest.param("2026-06-30", "Last day of Q2", id="end of Q2"),
-        pytest.param("2028-09-30", "Last day of Q3", id="end of Q3, leap"),
-        pytest.param("2026-10-01", None, id="day after end of Q3"),
+        pytest.param("2026-03-31", None, id="end of Q1: its line says so"),
+        pytest.param("2028-09-30", None, id="end of Q3, leap"),
     ],
 )
 def test_milestone(date, expected):
@@ -216,7 +219,7 @@ def test_milestone(date, expected):
 
 @pytest.mark.parametrize(
     ("total_days", "expected"),
-    [pytest.param(365, 9, id="common year"), pytest.param(366, 10, id="leap year")],
+    [pytest.param(365, 6, id="common year"), pytest.param(366, 7, id="leap year")],
 )
 def test_milestones_fall_on_distinct_days(total_days, expected):
     """Every milestone lands on its own day: a collision would hide one and
@@ -225,13 +228,86 @@ def test_milestones_fall_on_distinct_days(total_days, expected):
     assert len(days) == expected
 
 
-# ── progress_bar ─────────────────────────────────────────────────────────────
+# ── graphs ───────────────────────────────────────────────────────────────────
 
 
-def test_progress_bar():
-    assert progress_bar(0) == "░" * 20
-    assert progress_bar(33) == "▓" * 6 + "░" * 14
-    assert progress_bar(100) == "▓" * 20
+def test_dots():
+    assert dots(0, 3) == "🟠🔘🔘"
+    assert dots(1, 3) == "🔵🟠🔘"
+    assert dots(2, 3) == "🔵🔵🟠"
+
+
+@pytest.mark.parametrize(
+    ("date", "expected"),
+    [
+        pytest.param("2026-05-04", "🟠🔘🔘🔘🔘🔘🔘", id="Monday"),
+        pytest.param("2026-05-10", "🔵🔵🔵🔵🔵🔵🟠", id="Sunday"),
+    ],
+)
+def test_week_dots(date, expected):
+    assert week_dots(stats_for(date)) == [expected]
+
+
+@pytest.mark.parametrize(
+    ("date", "expected"),
+    [
+        pytest.param("2026-02-01", ["🟠🔘🔘🔘🔘🔘🔘", "🔘" * 7, "🔘" * 7, "🔘" * 7], id="28 days: four full rows"),
+        pytest.param(
+            "2028-02-29", ["🔵" * 7, "🔵" * 7, "🔵" * 7, "🔵" * 7, "🟠"], id="29 days, today in the short row"
+        ),
+        pytest.param("2026-04-09", ["🔵" * 7, "🔵🟠🔘🔘🔘🔘🔘", "🔘" * 7, "🔘" * 7, "🔘🔘"], id="30 days"),
+        pytest.param("2026-12-31", ["🔵" * 7, "🔵" * 7, "🔵" * 7, "🔵" * 7, "🔵🔵🟠"], id="31 days, last day"),
+    ],
+)
+def test_month_calendar_rows_start_on_the_1st(date, expected):
+    assert month_calendar(stats_for(date)) == expected
+
+
+@pytest.mark.parametrize(
+    ("date", "expected"),
+    [
+        pytest.param("2026-01-07", 0, id="day 7 of Q1"),
+        pytest.param("2026-01-08", 1, id="day 8 of Q1"),
+        pytest.param("2026-03-25", 11, id="day 84 of Q1"),
+        pytest.param("2026-03-26", 12, id="Q1's last cell takes 6 days"),
+        pytest.param("2028-03-31", 12, id="leap Q1's last cell takes 7 days"),
+        pytest.param("2026-12-24", 12, id="Q4's last cell takes 8 days"),
+    ],
+)
+def test_quarter_week(date, expected):
+    assert quarter_week(stats_for(date)) == expected
+
+
+def test_quarter_dots():
+    assert quarter_dots(stats_for("2026-05-04")) == ["🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘"]
+
+
+def test_year_grid():
+    assert year_grid(stats_for("2026-05-04")) == ["🔵" * 13, "🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘", "🔘" * 13, "🔘" * 13]
+
+
+def test_every_graph_marks_one_cell_now():
+    day = dt.date(2028, 1, 1)
+    while day.year == 2028:
+        d = day_stats(day)
+        for graph in (week_dots, month_calendar, quarter_dots, year_grid):
+            assert "".join(graph(d)).count("🟠") == 1, (day, graph.__name__)
+        day += dt.timedelta(days=1)
+
+
+# ── level_line ───────────────────────────────────────────────────────────────
+
+
+@pytest.mark.parametrize(
+    ("day", "total", "expected"),
+    [
+        pytest.param(4, 31, "May: 12% done, 27 days left", id="days left"),
+        pytest.param(30, 31, "May: 96% done, 1 day left", id="one day left"),
+        pytest.param(31, 31, "May: 100% done, last day", id="last day"),
+    ],
+)
+def test_level_line(day, total, expected):
+    assert level_line("May", day, total) == expected
 
 
 # ── event_description ────────────────────────────────────────────────────────
@@ -239,25 +315,41 @@ def test_progress_bar():
 
 def test_event_description_format():
     assert event_description(stats_for("2026-05-04")) == (
-        f"Day 124 of 365\n{progress_bar(33)} 33%\n241 days left in 2026\nQ2 · day 34 of 91\nWeek 19"
+        "Week 19: 14% done, 6 days left\n"
+        "🟠🔘🔘🔘🔘🔘🔘\n"
+        "\n"
+        "May: 12% done, 27 days left\n"
+        "🔵🔵🔵🟠🔘🔘🔘\n"
+        "🔘🔘🔘🔘🔘🔘🔘\n"
+        "🔘🔘🔘🔘🔘🔘🔘\n"
+        "🔘🔘🔘🔘🔘🔘🔘\n"
+        "🔘🔘🔘\n"
+        "\n"
+        "Q2: 37% done, 57 days left\n"
+        "🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘\n"
+        "\n"
+        "2026: 33% done, 241 days left\n"
+        "🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵\n"
+        "🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘\n"
+        "🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n"
+        "🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘"
     )
 
 
 def test_event_description_leads_with_milestone():
-    assert event_description(stats_for("2026-07-02")) == (
-        f"Halfway through 2026\nDay 183 of 365\n{progress_bar(50)} 50%\n182 days left in 2026\nQ3 · day 2 of 92\nWeek 27"
+    assert event_description(stats_for("2026-07-02")).startswith(
+        "Halfway through 2026\n\nWeek 27: 57% done, 3 days left\n"
     )
 
 
-def test_event_description_singular_day_left():
-    assert "1 day left in 2026" in event_description(stats_for("2026-12-30"))
-
-
 def test_event_description_last_day_of_year():
-    desc = event_description(stats_for("2026-12-31"))
-    assert "Last day of 2026" in desc
-    assert "days left" not in desc
+    lines = event_description(stats_for("2026-12-31")).split("\n")
+    assert "December: 100% done, last day" in lines
+    assert "Q4: 100% done, last day" in lines
+    assert "2026: 100% done, last day" in lines
 
 
 def test_event_description_names_iso_year_when_it_differs():
-    assert "Week 53 of 2026" in event_description(stats_for("2027-01-01"))
+    assert event_description(stats_for("2027-01-01")).startswith(
+        "First day of 2027\n\nWeek 53 of 2026: 71% done, 2 days left\n"
+    )
