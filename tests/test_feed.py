@@ -33,7 +33,7 @@ def test_page_shows_subscription_links(site):
     assert 'href="webcal://day-of-year-calendar.michelebologna.net/day-of-year.ics"' in page
     assert "Add calendar &rarr; From URL" in page
     assert "On 4 May 2026, for example, it reads:" in page
-    assert "124/365 · 33%" in page
+    assert "W19, Day 124, 33%" in page
 
 
 def test_page_links_the_public_feed_url(site):

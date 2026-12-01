@@ -3,36 +3,63 @@
 [![CI](https://github.com/mbologna/day-of-year-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/mbologna/day-of-year-calendar/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-An iCalendar (`.ics`) feed where each day shows its position in the year as an all-day event.
+An iCalendar (`.ics`) feed with an all-day event each day showing how far through its week, month, quarter and year it is, in percentages and dots.
 
 **Subscribe:** <https://day-of-year-calendar.michelebologna.net/>
 
 - Apple Calendar, Outlook and most desktop apps: `webcal://day-of-year-calendar.michelebologna.net/day-of-year.ics`
 - Google Calendar: *Add calendar → From URL* with `https://day-of-year-calendar.michelebologna.net/day-of-year.ics`, on a computer (the mobile app can't add calendars by URL).
 
-**Event format** (4 May 2026):
+**Event format** (Monday 4 May 2026):
 
-- Calendar grid: `124/365 · 33%`
+- Calendar grid: `W19, Day 124, 33%` (ISO week, day of the year, share of the year done)
 - Event detail:
 
   ```
-  Day 124 of 365
-  ▓▓▓▓▓▓░░░░░░░░░░░░░░ 33%
-  241 days left in 2026
-  Q2 · day 34 of 91
-  Week 19
+  Week 19: 14% done, 6 days left
+  🟠🔘🔘🔘🔘🔘🔘
+
+  May: 12% done, 27 days left
+  🔵🔵🔵🟠🔘🔘🔘
+  🔘🔘🔘🔘🔘🔘🔘
+  🔘🔘🔘🔘🔘🔘🔘
+  🔘🔘🔘🔘🔘🔘🔘
+  🔘🔘🔘
+
+  Q2: 37% done, 57 days left
+  🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
+
+  2026: 33% done, 241 days left
+  🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
+  🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
+  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
+  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
   ```
 
-The percentage is rounded down, so 100% only appears on the last day of the year, which reads `Last day of 2026` instead of a day count. The week is the ISO week; when its year differs from the calendar year, the line says so, e.g. `Week 53 of 2026` on 1 January 2027.
+The event zooms out from the week to the year. Each block is a line saying how far through it today is, then a graph whose orange dot is the block before it:
+
+- **Week:** its days, Monday to Sunday. The week is the ISO week; when its year differs from the calendar year, the line says so, e.g. `Week 53 of 2026` on 1 January 2027.
+- **Month:** its days in rows of seven from the 1st, so the last row is shorter.
+- **Quarter:** its weeks, 13 dots. The last dot covers what is left of the quarter's 90 to 92 days, 6 to 8 of them.
+- **Year:** its weeks, one row of 13 per quarter.
+
+Each percentage counts today as done and is rounded down, so 100% only appears on the last day, where the line reads `last day` instead of a count.
+
+The dots are 🔵 done, 🟠 today (or this week) and 🔘 still to come:
+
+- They are emoji because emoji are the only characters with one width in every font, so the rows line up in the apps' proportional fonts. Text dots such as `●○◉` range from 9 to 15 pt in Arial and Helvetica.
+- Each stays visible on a light and a dark background. White and yellow emoji all but vanish on white, black ones on a dark-mode background.
+- Blue, orange and grey stay apart for the common kinds of colour blindness, and all three are round. Today is orange rather than red, which reads as an error.
+
+No line is wider than 13 emoji, which fit in macOS Calendar's popover, an iPhone in portrait and Google Calendar's popup. `tests/test_width.py` checks every line against that width, measured in the system font.
 
 Notable days get an extra first line:
 
 - `First day of 2026`
 - `Leap day` on 29 February
-- `Halfway through 2026` on day 183 (2 July, or 1 July in a leap year), the first day the percentage reaches 50%
+- `Halfway through 2026` on day 183 (2 July, or 1 July in a leap year), the first day the year's percentage reaches 50%
 - `100th day of 2026`, and likewise the 200th and 300th
 - `Final 100 days of 2026` on 23 September, the day with 99 days left after it
-- `Last day of Q1`, Q2 and Q3 (the last day of Q4 is already `Last day of 2026`)
 
 ## How it's published
 
@@ -97,7 +124,7 @@ Dependencies resolve only to releases at least 7 days old (`exclude-newer` in `p
 
 ## Why not an existing tool
 
-- [webcal.guru](https://webcal.guru/)'s day-number calendars have no percentage, progress bar, quarter, ISO week line or notable days.
+- [webcal.guru](https://webcal.guru/)'s day-number calendars have no percentages, graphs, quarter, ISO week or notable days.
 - [CalendarLabs](https://www.calendarlabs.com/)' "Day Numbers" calendar is empty.
 
 Checked 2026-11-23.
