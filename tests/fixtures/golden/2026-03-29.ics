@@ -5861,7 +5861,7 @@ DTSTAMP:20260328T233000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:W53\, Day 1\, 0%
-DESCRIPTION:First day of 2027\n\nWeek 53 of 2026: 71% done\, 2 days left\n
+DESCRIPTION:First day of 2027\n\nWeek 53 (2026): 71% done\, 2 days left\n
  🔵🔵🔵🔵🟠🔘🔘\n\nJanuary: 3% done\, 30 days left\n🟠🔘
  🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘\n\nQ1: 1% done\, 89 d
@@ -5878,9 +5878,9 @@ DTSTAMP:20260328T233000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:W53\, Day 2\, 0%
-DESCRIPTION:Week 53 of 2026: 85% done\, 1 day left\n🔵🔵🔵🔵🔵
- 🟠🔘\n\nJanuary: 6% done\, 29 days left\n🔵🟠🔘🔘🔘🔘🔘\
- n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘
+DESCRIPTION:Week 53 (2026): 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠
+ 🔘\n\nJanuary: 6% done\, 29 days left\n🔵🟠🔘🔘🔘🔘🔘\n
+ 🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘
  🔘🔘🔘🔘\n🔘🔘🔘\n\nQ1: 2% done\, 88 days left\n🟠🔘🔘
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n\n2027: 0% done\, 363 days left\
  n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘
@@ -5894,7 +5894,7 @@ DTSTAMP:20260328T233000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:W53\, Day 3\, 0%
-DESCRIPTION:Week 53 of 2026: 100% done\, last day\n🔵🔵🔵🔵🔵🔵
+DESCRIPTION:Week 53 (2026): 100% done\, last day\n🔵🔵🔵🔵🔵🔵
  🟠\n\nJanuary: 9% done\, 28 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘
  🔘🔘🔘🔘\n🔘🔘🔘\n\nQ1: 3% done\, 87 days left\n🟠🔘🔘

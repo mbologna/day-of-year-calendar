@@ -15,7 +15,7 @@ DTSTAMP:20280229T120000Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:W52\, Day 1\, 0%
-DESCRIPTION:First day of 2028\n\nWeek 52 of 2027: 85% done\, 1 day left\n
+DESCRIPTION:First day of 2028\n\nWeek 52 (2027): 85% done\, 1 day left\n
  🔵🔵🔵🔵🔵🟠🔘\n\nJanuary: 3% done\, 30 days left\n🟠🔘
  🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘\n\nQ1: 1% done\, 90 d
@@ -32,7 +32,7 @@ DTSTAMP:20280229T120000Z
 DTSTART;VALUE=DATE:20280102
 DTEND;VALUE=DATE:20280103
 SUMMARY:W52\, Day 2\, 0%
-DESCRIPTION:Week 52 of 2027: 100% done\, last day\n🔵🔵🔵🔵🔵🔵
+DESCRIPTION:Week 52 (2027): 100% done\, last day\n🔵🔵🔵🔵🔵🔵
  🟠\n\nJanuary: 6% done\, 29 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘
  🔘🔘🔘🔘\n🔘🔘🔘\n\nQ1: 2% done\, 89 days left\n🟠🔘🔘
