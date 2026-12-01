@@ -38,7 +38,7 @@ An iCalendar (`.ics`) feed with an all-day event each day showing how far throug
 
 The event zooms out from the week to the year. Each block is a line saying how far through it today is, then a graph whose orange dot is the block before it:
 
-- **Week:** its days, Monday to Sunday. The week is the ISO week; when its year differs from the calendar year, the line says so, e.g. `Week 53 of 2026` on 1 January 2027.
+- **Week:** its days, Monday to Sunday. The week is the ISO week; when its year differs from the calendar year, the line says so, e.g. `Week 53 (2026)` on 1 January 2027.
 - **Month:** its days in rows of seven from the 1st, so the last row is shorter.
 - **Quarter:** its weeks, 13 dots. The last dot covers what is left of the quarter's 90 to 92 days, 6 to 8 of them.
 - **Year:** its weeks, one row of 13 per quarter.
@@ -51,7 +51,7 @@ The dots are 🔵 done, 🟠 today (or this week) and 🔘 still to come:
 - Each stays visible on a light and a dark background. White and yellow emoji all but vanish on white, black ones on a dark-mode background.
 - Blue, orange and grey stay apart for the common kinds of colour blindness, and all three are round. Today is orange rather than red, which reads as an error.
 
-No line is wider than a row of 13 emoji, which fits in macOS Calendar's popover, an iPhone in portrait and Google Calendar's popup. `tests/test_width.py` checks every line against that width, measured in the system font.
+Every line fits in 274.4 pt of the macOS system font at 15 pt, the widest line seen to fit in macOS Calendar's event popover; a row of 13 emoji is 273 pt. `tests/test_width.py` measures every line of every day from 2024 to 2035 against that limit, summing character widths taken with CoreText (`uv run python tests/measure_widths.py` regenerates the table when a new character appears).
 
 Notable days get an extra first line:
 

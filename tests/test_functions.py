@@ -351,5 +351,5 @@ def test_event_description_last_day_of_year():
 
 def test_event_description_names_iso_year_when_it_differs():
     assert event_description(stats_for("2027-01-01")).startswith(
-        "First day of 2027\n\nWeek 53 of 2026: 71% done, 2 days left\n"
+        "First day of 2027\n\nWeek 53 (2026): 71% done, 2 days left\n"
     )

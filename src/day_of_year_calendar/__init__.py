@@ -247,10 +247,10 @@ def event_description(d: DayStats) -> str:
 
     Notable days (see milestone()) open with a line of their own. The week
     names its ISO year only when it differs from the calendar year, e.g.
-    "Week 53 of 2026" on 1 January 2027. Every line fits the width of an
+    "Week 53 (2026)" on 1 January 2027. Every line fits the width of an
     iPhone or a macOS or Google Calendar popup (see tests/test_width.py).
     """
-    week = f"Week {d.week}" if d.week_year == d.year else f"Week {d.week} of {d.week_year}"
+    week = f"Week {d.week}" if d.week_year == d.year else f"Week {d.week} ({d.week_year})"
     blocks = [
         [level_line(week, d.weekday, 7), *week_dots(d)],
         [level_line(d.date.strftime("%B"), d.month_day, d.month_total), *month_calendar(d)],
