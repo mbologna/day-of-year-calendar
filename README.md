@@ -1,7 +1,17 @@
 # Day of Year Calendar
 
 [![CI](https://github.com/mbologna/day-of-year-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/mbologna/day-of-year-calendar/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![coverage gate](https://img.shields.io/badge/coverage%20gate-%E2%89%A598%25-brightgreen)](pyproject.toml)
+[![release](https://img.shields.io/github/v/release/mbologna/day-of-year-calendar?sort=semver)](https://github.com/mbologna/day-of-year-calendar/releases)
+[![Python](https://img.shields.io/badge/python-%E2%89%A53.15-blue?logo=python&logoColor=white)](pyproject.toml)
+[![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![Checked with mypy](https://www.mypy-lang.org/static/mypy_badge.svg)](https://mypy-lang.org/)
+[![security: bandit](https://img.shields.io/badge/security-bandit-yellow.svg)](https://github.com/PyCQA/bandit)
+[![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://github.com/pre-commit/pre-commit)
+[![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovatebot)](https://docs.renovatebot.com/)
+[![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-%23FE5196?logo=conventionalcommits&logoColor=white)](https://www.conventionalcommits.org/)
+[![Copier](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/copier-org/copier/master/img/badge/badge-grayscale-inverted-border-orange.json)](https://github.com/mbologna/python-app-template)
 
 An iCalendar (`.ics`) feed with an all-day event each day showing how far through its week, month, quarter and year it is, as percentages and emoji dots.
 
@@ -75,6 +85,8 @@ The [CI workflow](.github/workflows/ci.yml) runs the tests, then builds and depl
 - every Monday at 06:00 UTC, so the feed always runs at least 393 days ahead;
 - on a manual run.
 
+A release tag builds and deploys nothing: the site always comes from `main`.
+
 After deploying, the workflow fetches the published feed and fails if its `DTSTAMP` (the build time) is more than 8 days old. GitHub disables a public repo's scheduled workflows after 60 days without activity. Renovate's commits keep this one active. A disabled schedule runs nothing, so nothing fails either: if that ever happens, re-enable the workflow from the Actions tab.
 
 The feed tells calendar apps to refresh every 24 hours (`REFRESH-INTERVAL`, `X-PUBLISHED-TTL`).
@@ -107,9 +119,10 @@ Give cron the full path to `uvx` if its `PATH` does not include it. `day-of-year
 ## Development
 
 ```sh
-uv run pytest
+uv run pytest                     # with the coverage gate from pyproject.toml
 uv run ruff check . && uv run ruff format --check .
-uv run pre-commit run --all-files  # ruff, mypy, bandit and file checks; `uv run pre-commit install` runs them on each commit
+uv run pre-commit install         # the same checks before each commit
+uv run pre-commit run --all-files # ruff, mypy, bandit and file checks
 
 # Build into public/, optionally as if today were another date
 uv run day-of-year-calendar build --output-dir public --today 2027-01-01
@@ -120,7 +133,16 @@ uv run day-of-year-calendar check --max-age-days 8
 
 `tests/test_golden.py` compares the whole feed, byte for byte, with `tests/fixtures/golden/` for eight fixed dates (leap day, year ends, the halfway day, the DST change night, and UTC evenings that are already the next day in Rome). After an intended change to the feed, `UPDATE_GOLDEN=1 uv run pytest tests/test_golden.py` regenerates them; review the diff before committing.
 
-Dependencies resolve only to releases at least 7 days old (`exclude-newer` in `pyproject.toml`). The script itself needs none.
+Dependencies resolve only to releases at least 7 days old (`exclude-newer`
+in `pyproject.toml`), and CI installs exactly what `uv.lock` pins.
+To take a CVE fix released less than 7 days ago, add the package to
+`exclude-newer-package` as `<name> = false`, run `uv lock`, and remove the
+entry once the release is a week old. The script itself needs no
+dependencies.
+
+The skeleton (CI, lint and test configuration) comes from
+[python-app-template](https://github.com/mbologna/python-app-template);
+Renovate proposes its updates as pull requests.
 
 ## Why not an existing tool
 
@@ -132,8 +154,17 @@ Checked 2026-11-23; WeeklyDots and Year in Dots 2026-11-30.
 
 ## Versioning
 
-`main` is what runs: every push to it deploys the feed to GitHub Pages. Releases follow SemVer as a changelog: the Monday run's [auto-release](https://github.com/mbologna/auto-release) tags `vX.Y.Z` from the [Conventional Commit](https://www.conventionalcommits.org/) types merged since the last tag (`feat` minor; `fix`, `perf`, `revert` patch; a breaking change major), or cuts a maintenance release when only dependency updates landed. The tag builds and deploys nothing; its [GitHub Release](https://github.com/mbologna/day-of-year-calendar/releases) lists the changes. See the [versioning standard](https://github.com/mbologna/.github/blob/main/VERSIONING.md).
+Releases are the git tags `vX.Y.Z` and their GitHub Releases, a changelog
+of the commit subjects. They follow SemVer:
+[auto-release](https://github.com/mbologna/auto-release) tags them from the
+Conventional Commit types (`feat` minor; `fix`, `perf`, `revert` patch; a
+breaking change major). A weekly CI run (Monday 06:00 UTC) tags the next
+version when such a commit landed, or a maintenance patch when dependency
+updates are waiting; a `fix(security)` commit releases on the push that
+brings it. A tag builds nothing. `version` in `pyproject.toml` is a
+placeholder and stays `0.0.0`. See the
+[versioning standard](https://github.com/mbologna/.github/blob/main/VERSIONING.md).
 
-## License
+## Licence
 
-MIT, see [LICENSE](LICENSE).
+MIT: see [LICENSE](LICENSE).
