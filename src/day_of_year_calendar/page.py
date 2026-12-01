@@ -98,7 +98,8 @@ TEMPLATE = """<!DOCTYPE html>
     <h1>📅 Day of Year Calendar</h1>
 
     <div class="info-box">
-        Adds an all-day event to every day showing how far through the year it is.
+        Adds an all-day event to every day showing how far through its week, month,
+        quarter and year it is.
         On {built}, for example, it reads:
         <div class="preview">
             <div class="preview-summary">{summary}</div>
