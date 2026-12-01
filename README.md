@@ -3,7 +3,7 @@
 [![CI](https://github.com/mbologna/day-of-year-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/mbologna/day-of-year-calendar/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-An iCalendar (`.ics`) feed with an all-day event each day showing how far through its week, month, quarter and year it is, in percentages and dots.
+An iCalendar (`.ics`) feed with an all-day event each day showing how far through its week, month, quarter and year it is, as percentages and emoji dots.
 
 **Subscribe:** <https://day-of-year-calendar.michelebologna.net/>
 
@@ -51,7 +51,7 @@ The dots are 🔵 done, 🟠 today (or this week) and 🔘 still to come:
 - Each stays visible on a light and a dark background. White and yellow emoji all but vanish on white, black ones on a dark-mode background.
 - Blue, orange and grey stay apart for the common kinds of colour blindness, and all three are round. Today is orange rather than red, which reads as an error.
 
-No line is wider than 13 emoji, which fit in macOS Calendar's popover, an iPhone in portrait and Google Calendar's popup. `tests/test_width.py` checks every line against that width, measured in the system font.
+No line is wider than a row of 13 emoji, which fits in macOS Calendar's popover, an iPhone in portrait and Google Calendar's popup. `tests/test_width.py` checks every line against that width, measured in the system font.
 
 Notable days get an extra first line:
 
@@ -126,8 +126,9 @@ Dependencies resolve only to releases at least 7 days old (`exclude-newer` in `p
 
 - [webcal.guru](https://webcal.guru/)'s day-number calendars have no percentages, graphs, quarter, ISO week or notable days.
 - [CalendarLabs](https://www.calendarlabs.com/)' "Day Numbers" calendar is empty.
+- [WeeklyDots](https://www.weeklydots.com/) and [Year in Dots](https://yearindots.com/) draw the year as dots, the idea the graphs here borrow, but on an iPhone lock-screen wallpaper refreshed by an iOS Shortcut, not in a calendar, and without the week, month and quarter.
 
-Checked 2026-11-23.
+Checked 2026-11-23; WeeklyDots and Year in Dots 2026-11-30.
 
 ## Versioning
 
