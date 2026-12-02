@@ -37,8 +37,9 @@ iCalendar feed that shows each day's position in the year (124/365 · 33%) as an
   with `--locked`. `exclude-newer` keeps releases younger than 7 days out.
   The package itself uses only the standard library (`dependencies` in
   `pyproject.toml` is empty).
-- The pre-commit hooks run ruff, mypy and bandit; mypy and bandit run on
-  Python 3.15 so they parse the newest syntax.
+- The pre-commit hooks run ruff, mypy and bandit in the project's
+  environment (`uv run`): type stubs (`types-requests` and the like) go in
+  the `dev` group, `uv add --dev <stubs>`.
 - `requires-python` is `>=3.15`, and ruff's `target-version` matches it.
 - Nothing reads `version` in `pyproject.toml` at run time: the tags are the
   version.
