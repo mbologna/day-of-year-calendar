@@ -116,7 +116,9 @@ TEMPLATE = """<!DOCTYPE html>
     <div class="url-display" id="sub-url">{ics_url}</div>
     <button class="copy-button" onclick="copyLink(this)">Copy link</button>
 
-    <p class="footer">The feed is rebuilt every week and always runs at least a year ahead.</p>
+    <p class="footer">The feed is rebuilt every week and always runs at least a year ahead.
+    Each event alerts at 9:00 on its day: Apple Calendar shows the alert unless the
+    subscription&rsquo;s Remove Alerts setting is on; Google Calendar ignores it.</p>
 </div>
 <script>
 // Copy the subscription link. Where the Clipboard API is missing or refused

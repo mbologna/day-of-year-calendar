@@ -20,6 +20,8 @@ An iCalendar (`.ics`) feed with an all-day event each day showing how far throug
 - Apple Calendar, Outlook and most desktop apps: `webcal://day-of-year-calendar.michelebologna.net/day-of-year.ics`
 - Google Calendar: *Add calendar → From URL* with `https://day-of-year-calendar.michelebologna.net/day-of-year.ics`, on a computer (the mobile app can't add calendars by URL).
 
+Each event alerts at 9:00 on its day. Subscribed events can't be edited, so the feed sets the alert: Apple Calendar shows it unless the subscription's Remove Alerts setting is on, and Google Calendar ignores alerts in a calendar added by URL.
+
 **Event format** (Monday 4 May 2026):
 
 - Calendar grid: `W19, Day 124, 33%` (ISO week, day of the year, share of the year done)

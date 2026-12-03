@@ -24,6 +24,11 @@ DESCRIPTION:Week 49: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 336\, 92%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251203@day-of-year-calendar
@@ -40,6 +45,11 @@ DESCRIPTION:Week 49: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 337\, 92%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251204@day-of-year-calendar
@@ -56,6 +66,11 @@ DESCRIPTION:Week 49: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 338\, 92%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251205@day-of-year-calendar
@@ -72,6 +87,11 @@ DESCRIPTION:Week 49: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 339\, 92%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251206@day-of-year-calendar
@@ -88,6 +108,11 @@ DESCRIPTION:Week 49: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 340\, 93%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251207@day-of-year-calendar
@@ -104,6 +129,11 @@ DESCRIPTION:Week 49: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 341\, 93%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251208@day-of-year-calendar
@@ -120,6 +150,11 @@ DESCRIPTION:Week 50: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 342\, 93%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251209@day-of-year-calendar
@@ -136,6 +171,11 @@ DESCRIPTION:Week 50: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 343\, 93%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251210@day-of-year-calendar
@@ -152,6 +192,11 @@ DESCRIPTION:Week 50: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 344\, 94%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251211@day-of-year-calendar
@@ -168,6 +213,11 @@ DESCRIPTION:Week 50: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 345\, 94%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251212@day-of-year-calendar
@@ -184,6 +234,11 @@ DESCRIPTION:Week 50: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 346\, 94%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251213@day-of-year-calendar
@@ -200,6 +255,11 @@ DESCRIPTION:Week 50: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 347\, 95%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251214@day-of-year-calendar
@@ -216,6 +276,11 @@ DESCRIPTION:Week 50: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 348\, 95%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251215@day-of-year-calendar
@@ -232,6 +297,11 @@ DESCRIPTION:Week 51: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 349\, 95%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251216@day-of-year-calendar
@@ -248,6 +318,11 @@ DESCRIPTION:Week 51: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 350\, 95%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251217@day-of-year-calendar
@@ -264,6 +339,11 @@ DESCRIPTION:Week 51: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 351\, 96%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251218@day-of-year-calendar
@@ -280,6 +360,11 @@ DESCRIPTION:Week 51: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 352\, 96%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251219@day-of-year-calendar
@@ -296,6 +381,11 @@ DESCRIPTION:Week 51: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 353\, 96%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251220@day-of-year-calendar
@@ -312,6 +402,11 @@ DESCRIPTION:Week 51: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 354\, 96%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251221@day-of-year-calendar
@@ -328,6 +423,11 @@ DESCRIPTION:Week 51: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 355\, 97%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251222@day-of-year-calendar
@@ -344,6 +444,11 @@ DESCRIPTION:Week 52: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 356\, 97%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251223@day-of-year-calendar
@@ -360,6 +465,11 @@ DESCRIPTION:Week 52: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 357\, 97%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251224@day-of-year-calendar
@@ -376,6 +486,11 @@ DESCRIPTION:Week 52: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 358\, 98%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251225@day-of-year-calendar
@@ -392,6 +507,11 @@ DESCRIPTION:Week 52: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 359\, 98%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251226@day-of-year-calendar
@@ -408,6 +528,11 @@ DESCRIPTION:Week 52: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 360\, 98%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251227@day-of-year-calendar
@@ -424,6 +549,11 @@ DESCRIPTION:Week 52: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 361\, 98%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251228@day-of-year-calendar
@@ -440,6 +570,11 @@ DESCRIPTION:Week 52: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 362\, 99%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251229@day-of-year-calendar
@@ -456,6 +591,11 @@ DESCRIPTION:Week 1 (2026): 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 363\, 99%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251230@day-of-year-calendar
@@ -472,6 +612,11 @@ DESCRIPTION:Week 1 (2026): 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 364\, 99%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20251231@day-of-year-calendar
@@ -488,6 +633,11 @@ DESCRIPTION:Week 1 (2026): 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 365\, 100%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260101@day-of-year-calendar
@@ -505,6 +655,11 @@ DESCRIPTION:First day of 2026\n\nWeek 1: 57% done\, 3 days left\n🔵🔵
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 1\, 0%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260102@day-of-year-calendar
@@ -521,6 +676,11 @@ DESCRIPTION:Week 1: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 2\, 0%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260103@day-of-year-calendar
@@ -537,6 +697,11 @@ DESCRIPTION:Week 1: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 3\, 0%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260104@day-of-year-calendar
@@ -553,6 +718,11 @@ DESCRIPTION:Week 1: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nJ
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 4\, 1%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260105@day-of-year-calendar
@@ -569,6 +739,11 @@ DESCRIPTION:Week 2: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 5\, 1%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260106@day-of-year-calendar
@@ -585,6 +760,11 @@ DESCRIPTION:Week 2: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 6\, 1%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260107@day-of-year-calendar
@@ -601,6 +781,11 @@ DESCRIPTION:Week 2: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 7\, 1%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260108@day-of-year-calendar
@@ -617,6 +802,11 @@ DESCRIPTION:Week 2: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 8\, 2%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260109@day-of-year-calendar
@@ -633,6 +823,11 @@ DESCRIPTION:Week 2: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 9\, 2%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260110@day-of-year-calendar
@@ -649,6 +844,11 @@ DESCRIPTION:Week 2: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 10\, 2%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260111@day-of-year-calendar
@@ -665,6 +865,11 @@ DESCRIPTION:Week 2: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nJ
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 11\, 3%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260112@day-of-year-calendar
@@ -681,6 +886,11 @@ DESCRIPTION:Week 3: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 12\, 3%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260113@day-of-year-calendar
@@ -697,6 +907,11 @@ DESCRIPTION:Week 3: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 13\, 3%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260114@day-of-year-calendar
@@ -713,6 +928,11 @@ DESCRIPTION:Week 3: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 14\, 3%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260115@day-of-year-calendar
@@ -729,6 +949,11 @@ DESCRIPTION:Week 3: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 15\, 4%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260116@day-of-year-calendar
@@ -745,6 +970,11 @@ DESCRIPTION:Week 3: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 16\, 4%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260117@day-of-year-calendar
@@ -761,6 +991,11 @@ DESCRIPTION:Week 3: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 17\, 4%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260118@day-of-year-calendar
@@ -777,6 +1012,11 @@ DESCRIPTION:Week 3: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nJ
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 18\, 4%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260119@day-of-year-calendar
@@ -793,6 +1033,11 @@ DESCRIPTION:Week 4: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 19\, 5%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260120@day-of-year-calendar
@@ -809,6 +1054,11 @@ DESCRIPTION:Week 4: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 20\, 5%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260121@day-of-year-calendar
@@ -825,6 +1075,11 @@ DESCRIPTION:Week 4: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 21\, 5%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260122@day-of-year-calendar
@@ -841,6 +1096,11 @@ DESCRIPTION:Week 4: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 22\, 6%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260123@day-of-year-calendar
@@ -857,6 +1117,11 @@ DESCRIPTION:Week 4: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 23\, 6%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260124@day-of-year-calendar
@@ -873,6 +1138,11 @@ DESCRIPTION:Week 4: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 24\, 6%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260125@day-of-year-calendar
@@ -889,6 +1159,11 @@ DESCRIPTION:Week 4: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nJ
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 25\, 6%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260126@day-of-year-calendar
@@ -905,6 +1180,11 @@ DESCRIPTION:Week 5: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 26\, 7%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260127@day-of-year-calendar
@@ -921,6 +1201,11 @@ DESCRIPTION:Week 5: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 27\, 7%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260128@day-of-year-calendar
@@ -937,6 +1222,11 @@ DESCRIPTION:Week 5: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 28\, 7%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260129@day-of-year-calendar
@@ -953,6 +1243,11 @@ DESCRIPTION:Week 5: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 29\, 7%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260130@day-of-year-calendar
@@ -969,6 +1264,11 @@ DESCRIPTION:Week 5: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 30\, 8%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260131@day-of-year-calendar
@@ -985,6 +1285,11 @@ DESCRIPTION:Week 5: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 31\, 8%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260201@day-of-year-calendar
@@ -1001,6 +1306,11 @@ DESCRIPTION:Week 5: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nF
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 32\, 8%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260202@day-of-year-calendar
@@ -1017,6 +1327,11 @@ DESCRIPTION:Week 6: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W6\, Day 33\, 9%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260203@day-of-year-calendar
@@ -1033,6 +1348,11 @@ DESCRIPTION:Week 6: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W6\, Day 34\, 9%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260204@day-of-year-calendar
@@ -1049,6 +1369,11 @@ DESCRIPTION:Week 6: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W6\, Day 35\, 9%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260205@day-of-year-calendar
@@ -1065,6 +1390,11 @@ DESCRIPTION:Week 6: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W6\, Day 36\, 9%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260206@day-of-year-calendar
@@ -1081,6 +1411,11 @@ DESCRIPTION:Week 6: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W6\, Day 37\, 10%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260207@day-of-year-calendar
@@ -1097,6 +1432,11 @@ DESCRIPTION:Week 6: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W6\, Day 38\, 10%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260208@day-of-year-calendar
@@ -1113,6 +1453,11 @@ DESCRIPTION:Week 6: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nF
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W6\, Day 39\, 10%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260209@day-of-year-calendar
@@ -1129,6 +1474,11 @@ DESCRIPTION:Week 7: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W7\, Day 40\, 10%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260210@day-of-year-calendar
@@ -1145,6 +1495,11 @@ DESCRIPTION:Week 7: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W7\, Day 41\, 11%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260211@day-of-year-calendar
@@ -1161,6 +1516,11 @@ DESCRIPTION:Week 7: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W7\, Day 42\, 11%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260212@day-of-year-calendar
@@ -1177,6 +1537,11 @@ DESCRIPTION:Week 7: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W7\, Day 43\, 11%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260213@day-of-year-calendar
@@ -1193,6 +1558,11 @@ DESCRIPTION:Week 7: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W7\, Day 44\, 12%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260214@day-of-year-calendar
@@ -1209,6 +1579,11 @@ DESCRIPTION:Week 7: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W7\, Day 45\, 12%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260215@day-of-year-calendar
@@ -1225,6 +1600,11 @@ DESCRIPTION:Week 7: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nF
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W7\, Day 46\, 12%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260216@day-of-year-calendar
@@ -1241,6 +1621,11 @@ DESCRIPTION:Week 8: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W8\, Day 47\, 12%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260217@day-of-year-calendar
@@ -1257,6 +1642,11 @@ DESCRIPTION:Week 8: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W8\, Day 48\, 13%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260218@day-of-year-calendar
@@ -1273,6 +1663,11 @@ DESCRIPTION:Week 8: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W8\, Day 49\, 13%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260219@day-of-year-calendar
@@ -1289,6 +1684,11 @@ DESCRIPTION:Week 8: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W8\, Day 50\, 13%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260220@day-of-year-calendar
@@ -1305,6 +1705,11 @@ DESCRIPTION:Week 8: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W8\, Day 51\, 13%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260221@day-of-year-calendar
@@ -1321,6 +1726,11 @@ DESCRIPTION:Week 8: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W8\, Day 52\, 14%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260222@day-of-year-calendar
@@ -1337,6 +1747,11 @@ DESCRIPTION:Week 8: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nF
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W8\, Day 53\, 14%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260223@day-of-year-calendar
@@ -1353,6 +1768,11 @@ DESCRIPTION:Week 9: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W9\, Day 54\, 14%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260224@day-of-year-calendar
@@ -1369,6 +1789,11 @@ DESCRIPTION:Week 9: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W9\, Day 55\, 15%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260225@day-of-year-calendar
@@ -1385,6 +1810,11 @@ DESCRIPTION:Week 9: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W9\, Day 56\, 15%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260226@day-of-year-calendar
@@ -1401,6 +1831,11 @@ DESCRIPTION:Week 9: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W9\, Day 57\, 15%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260227@day-of-year-calendar
@@ -1417,6 +1852,11 @@ DESCRIPTION:Week 9: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W9\, Day 58\, 15%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260228@day-of-year-calendar
@@ -1433,6 +1873,11 @@ DESCRIPTION:Week 9: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n🔘
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W9\, Day 59\, 16%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260301@day-of-year-calendar
@@ -1449,6 +1894,11 @@ DESCRIPTION:Week 9: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nM
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W9\, Day 60\, 16%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260302@day-of-year-calendar
@@ -1465,6 +1915,11 @@ DESCRIPTION:Week 10: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W10\, Day 61\, 16%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260303@day-of-year-calendar
@@ -1481,6 +1936,11 @@ DESCRIPTION:Week 10: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W10\, Day 62\, 16%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260304@day-of-year-calendar
@@ -1497,6 +1957,11 @@ DESCRIPTION:Week 10: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W10\, Day 63\, 17%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260305@day-of-year-calendar
@@ -1513,6 +1978,11 @@ DESCRIPTION:Week 10: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W10\, Day 64\, 17%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260306@day-of-year-calendar
@@ -1529,6 +1999,11 @@ DESCRIPTION:Week 10: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W10\, Day 65\, 17%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260307@day-of-year-calendar
@@ -1545,6 +2020,11 @@ DESCRIPTION:Week 10: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W10\, Day 66\, 18%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260308@day-of-year-calendar
@@ -1561,6 +2041,11 @@ DESCRIPTION:Week 10: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W10\, Day 67\, 18%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260309@day-of-year-calendar
@@ -1577,6 +2062,11 @@ DESCRIPTION:Week 11: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W11\, Day 68\, 18%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260310@day-of-year-calendar
@@ -1593,6 +2083,11 @@ DESCRIPTION:Week 11: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W11\, Day 69\, 18%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260311@day-of-year-calendar
@@ -1609,6 +2104,11 @@ DESCRIPTION:Week 11: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W11\, Day 70\, 19%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260312@day-of-year-calendar
@@ -1625,6 +2125,11 @@ DESCRIPTION:Week 11: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W11\, Day 71\, 19%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260313@day-of-year-calendar
@@ -1641,6 +2146,11 @@ DESCRIPTION:Week 11: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W11\, Day 72\, 19%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260314@day-of-year-calendar
@@ -1657,6 +2167,11 @@ DESCRIPTION:Week 11: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W11\, Day 73\, 20%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260315@day-of-year-calendar
@@ -1673,6 +2188,11 @@ DESCRIPTION:Week 11: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W11\, Day 74\, 20%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260316@day-of-year-calendar
@@ -1689,6 +2209,11 @@ DESCRIPTION:Week 12: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W12\, Day 75\, 20%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260317@day-of-year-calendar
@@ -1705,6 +2230,11 @@ DESCRIPTION:Week 12: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W12\, Day 76\, 20%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260318@day-of-year-calendar
@@ -1721,6 +2251,11 @@ DESCRIPTION:Week 12: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W12\, Day 77\, 21%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260319@day-of-year-calendar
@@ -1737,6 +2272,11 @@ DESCRIPTION:Week 12: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W12\, Day 78\, 21%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260320@day-of-year-calendar
@@ -1753,6 +2293,11 @@ DESCRIPTION:Week 12: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W12\, Day 79\, 21%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260321@day-of-year-calendar
@@ -1769,6 +2314,11 @@ DESCRIPTION:Week 12: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W12\, Day 80\, 21%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260322@day-of-year-calendar
@@ -1785,6 +2335,11 @@ DESCRIPTION:Week 12: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W12\, Day 81\, 22%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260323@day-of-year-calendar
@@ -1801,6 +2356,11 @@ DESCRIPTION:Week 13: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W13\, Day 82\, 22%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260324@day-of-year-calendar
@@ -1817,6 +2377,11 @@ DESCRIPTION:Week 13: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W13\, Day 83\, 22%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260325@day-of-year-calendar
@@ -1833,6 +2398,11 @@ DESCRIPTION:Week 13: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W13\, Day 84\, 23%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260326@day-of-year-calendar
@@ -1849,6 +2419,11 @@ DESCRIPTION:Week 13: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W13\, Day 85\, 23%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260327@day-of-year-calendar
@@ -1865,6 +2440,11 @@ DESCRIPTION:Week 13: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W13\, Day 86\, 23%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260328@day-of-year-calendar
@@ -1881,6 +2461,11 @@ DESCRIPTION:Week 13: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W13\, Day 87\, 23%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260329@day-of-year-calendar
@@ -1897,6 +2482,11 @@ DESCRIPTION:Week 13: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W13\, Day 88\, 24%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260330@day-of-year-calendar
@@ -1913,6 +2503,11 @@ DESCRIPTION:Week 14: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W14\, Day 89\, 24%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260331@day-of-year-calendar
@@ -1929,6 +2524,11 @@ DESCRIPTION:Week 14: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W14\, Day 90\, 24%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260401@day-of-year-calendar
@@ -1945,6 +2545,11 @@ DESCRIPTION:Week 14: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W14\, Day 91\, 24%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260402@day-of-year-calendar
@@ -1961,6 +2566,11 @@ DESCRIPTION:Week 14: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W14\, Day 92\, 25%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260403@day-of-year-calendar
@@ -1977,6 +2587,11 @@ DESCRIPTION:Week 14: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W14\, Day 93\, 25%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260404@day-of-year-calendar
@@ -1993,6 +2608,11 @@ DESCRIPTION:Week 14: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W14\, Day 94\, 25%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260405@day-of-year-calendar
@@ -2009,6 +2629,11 @@ DESCRIPTION:Week 14: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W14\, Day 95\, 26%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260406@day-of-year-calendar
@@ -2025,6 +2650,11 @@ DESCRIPTION:Week 15: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W15\, Day 96\, 26%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260407@day-of-year-calendar
@@ -2041,6 +2671,11 @@ DESCRIPTION:Week 15: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W15\, Day 97\, 26%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260408@day-of-year-calendar
@@ -2057,6 +2692,11 @@ DESCRIPTION:Week 15: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W15\, Day 98\, 26%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260409@day-of-year-calendar
@@ -2073,6 +2713,11 @@ DESCRIPTION:Week 15: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W15\, Day 99\, 27%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260410@day-of-year-calendar
@@ -2090,6 +2735,11 @@ DESCRIPTION:100th day of 2026\n\nWeek 15: 71% done\, 2 days left\n🔵🔵
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W15\, Day 100\, 27%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260411@day-of-year-calendar
@@ -2106,6 +2756,11 @@ DESCRIPTION:Week 15: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W15\, Day 101\, 27%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260412@day-of-year-calendar
@@ -2122,6 +2777,11 @@ DESCRIPTION:Week 15: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W15\, Day 102\, 27%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260413@day-of-year-calendar
@@ -2138,6 +2798,11 @@ DESCRIPTION:Week 16: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W16\, Day 103\, 28%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260414@day-of-year-calendar
@@ -2154,6 +2819,11 @@ DESCRIPTION:Week 16: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W16\, Day 104\, 28%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260415@day-of-year-calendar
@@ -2170,6 +2840,11 @@ DESCRIPTION:Week 16: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W16\, Day 105\, 28%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260416@day-of-year-calendar
@@ -2186,6 +2861,11 @@ DESCRIPTION:Week 16: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W16\, Day 106\, 29%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260417@day-of-year-calendar
@@ -2202,6 +2882,11 @@ DESCRIPTION:Week 16: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W16\, Day 107\, 29%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260418@day-of-year-calendar
@@ -2218,6 +2903,11 @@ DESCRIPTION:Week 16: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W16\, Day 108\, 29%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260419@day-of-year-calendar
@@ -2234,6 +2924,11 @@ DESCRIPTION:Week 16: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W16\, Day 109\, 29%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260420@day-of-year-calendar
@@ -2250,6 +2945,11 @@ DESCRIPTION:Week 17: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W17\, Day 110\, 30%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260421@day-of-year-calendar
@@ -2266,6 +2966,11 @@ DESCRIPTION:Week 17: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W17\, Day 111\, 30%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260422@day-of-year-calendar
@@ -2282,6 +2987,11 @@ DESCRIPTION:Week 17: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W17\, Day 112\, 30%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260423@day-of-year-calendar
@@ -2298,6 +3008,11 @@ DESCRIPTION:Week 17: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W17\, Day 113\, 30%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260424@day-of-year-calendar
@@ -2314,6 +3029,11 @@ DESCRIPTION:Week 17: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W17\, Day 114\, 31%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260425@day-of-year-calendar
@@ -2330,6 +3050,11 @@ DESCRIPTION:Week 17: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W17\, Day 115\, 31%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260426@day-of-year-calendar
@@ -2346,6 +3071,11 @@ DESCRIPTION:Week 17: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W17\, Day 116\, 31%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260427@day-of-year-calendar
@@ -2362,6 +3092,11 @@ DESCRIPTION:Week 18: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W18\, Day 117\, 32%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260428@day-of-year-calendar
@@ -2378,6 +3113,11 @@ DESCRIPTION:Week 18: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W18\, Day 118\, 32%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260429@day-of-year-calendar
@@ -2394,6 +3134,11 @@ DESCRIPTION:Week 18: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W18\, Day 119\, 32%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260430@day-of-year-calendar
@@ -2410,6 +3155,11 @@ DESCRIPTION:Week 18: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W18\, Day 120\, 32%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260501@day-of-year-calendar
@@ -2426,6 +3176,11 @@ DESCRIPTION:Week 18: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W18\, Day 121\, 33%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260502@day-of-year-calendar
@@ -2442,6 +3197,11 @@ DESCRIPTION:Week 18: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W18\, Day 122\, 33%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260503@day-of-year-calendar
@@ -2458,6 +3218,11 @@ DESCRIPTION:Week 18: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W18\, Day 123\, 33%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260504@day-of-year-calendar
@@ -2474,6 +3239,11 @@ DESCRIPTION:Week 19: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W19\, Day 124\, 33%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260505@day-of-year-calendar
@@ -2490,6 +3260,11 @@ DESCRIPTION:Week 19: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W19\, Day 125\, 34%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260506@day-of-year-calendar
@@ -2506,6 +3281,11 @@ DESCRIPTION:Week 19: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W19\, Day 126\, 34%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260507@day-of-year-calendar
@@ -2522,6 +3302,11 @@ DESCRIPTION:Week 19: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W19\, Day 127\, 34%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260508@day-of-year-calendar
@@ -2538,6 +3323,11 @@ DESCRIPTION:Week 19: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W19\, Day 128\, 35%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260509@day-of-year-calendar
@@ -2554,6 +3344,11 @@ DESCRIPTION:Week 19: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W19\, Day 129\, 35%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260510@day-of-year-calendar
@@ -2570,6 +3365,11 @@ DESCRIPTION:Week 19: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W19\, Day 130\, 35%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260511@day-of-year-calendar
@@ -2586,6 +3386,11 @@ DESCRIPTION:Week 20: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W20\, Day 131\, 35%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260512@day-of-year-calendar
@@ -2602,6 +3407,11 @@ DESCRIPTION:Week 20: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W20\, Day 132\, 36%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260513@day-of-year-calendar
@@ -2618,6 +3428,11 @@ DESCRIPTION:Week 20: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🟠🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W20\, Day 133\, 36%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260514@day-of-year-calendar
@@ -2634,6 +3449,11 @@ DESCRIPTION:Week 20: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🟠🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W20\, Day 134\, 36%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260515@day-of-year-calendar
@@ -2650,6 +3470,11 @@ DESCRIPTION:Week 20: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🟠🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W20\, Day 135\, 36%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260516@day-of-year-calendar
@@ -2666,6 +3491,11 @@ DESCRIPTION:Week 20: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🟠🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W20\, Day 136\, 37%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260517@day-of-year-calendar
@@ -2682,6 +3512,11 @@ DESCRIPTION:Week 20: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🟠🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W20\, Day 137\, 37%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260518@day-of-year-calendar
@@ -2698,6 +3533,11 @@ DESCRIPTION:Week 21: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🟠🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W21\, Day 138\, 37%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260519@day-of-year-calendar
@@ -2714,6 +3554,11 @@ DESCRIPTION:Week 21: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🟠🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W21\, Day 139\, 38%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260520@day-of-year-calendar
@@ -2730,6 +3575,11 @@ DESCRIPTION:Week 21: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🟠🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W21\, Day 140\, 38%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260521@day-of-year-calendar
@@ -2746,6 +3596,11 @@ DESCRIPTION:Week 21: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🟠🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W21\, Day 141\, 38%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260522@day-of-year-calendar
@@ -2762,6 +3617,11 @@ DESCRIPTION:Week 21: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🟠🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W21\, Day 142\, 38%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260523@day-of-year-calendar
@@ -2778,6 +3638,11 @@ DESCRIPTION:Week 21: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🟠🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W21\, Day 143\, 39%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260524@day-of-year-calendar
@@ -2794,6 +3659,11 @@ DESCRIPTION:Week 21: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🟠🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W21\, Day 144\, 39%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260525@day-of-year-calendar
@@ -2810,6 +3680,11 @@ DESCRIPTION:Week 22: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🟠🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W22\, Day 145\, 39%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260526@day-of-year-calendar
@@ -2826,6 +3701,11 @@ DESCRIPTION:Week 22: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🟠🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W22\, Day 146\, 40%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260527@day-of-year-calendar
@@ -2842,6 +3722,11 @@ DESCRIPTION:Week 22: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🟠🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W22\, Day 147\, 40%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260528@day-of-year-calendar
@@ -2858,6 +3743,11 @@ DESCRIPTION:Week 22: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🟠🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W22\, Day 148\, 40%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260529@day-of-year-calendar
@@ -2874,6 +3764,11 @@ DESCRIPTION:Week 22: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🟠🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W22\, Day 149\, 40%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260530@day-of-year-calendar
@@ -2890,6 +3785,11 @@ DESCRIPTION:Week 22: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🟠🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W22\, Day 150\, 41%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260531@day-of-year-calendar
@@ -2906,6 +3806,11 @@ DESCRIPTION:Week 22: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🟠🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W22\, Day 151\, 41%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260601@day-of-year-calendar
@@ -2922,6 +3827,11 @@ DESCRIPTION:Week 23: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🟠🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W23\, Day 152\, 41%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260602@day-of-year-calendar
@@ -2938,6 +3848,11 @@ DESCRIPTION:Week 23: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🟠🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W23\, Day 153\, 41%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260603@day-of-year-calendar
@@ -2954,6 +3869,11 @@ DESCRIPTION:Week 23: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🟠🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W23\, Day 154\, 42%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260604@day-of-year-calendar
@@ -2970,6 +3890,11 @@ DESCRIPTION:Week 23: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🟠🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W23\, Day 155\, 42%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260605@day-of-year-calendar
@@ -2986,6 +3911,11 @@ DESCRIPTION:Week 23: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🟠🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W23\, Day 156\, 42%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260606@day-of-year-calendar
@@ -3002,6 +3932,11 @@ DESCRIPTION:Week 23: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🟠🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W23\, Day 157\, 43%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260607@day-of-year-calendar
@@ -3018,6 +3953,11 @@ DESCRIPTION:Week 23: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🟠🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W23\, Day 158\, 43%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260608@day-of-year-calendar
@@ -3034,6 +3974,11 @@ DESCRIPTION:Week 24: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🟠🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W24\, Day 159\, 43%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260609@day-of-year-calendar
@@ -3050,6 +3995,11 @@ DESCRIPTION:Week 24: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🟠🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W24\, Day 160\, 43%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260610@day-of-year-calendar
@@ -3066,6 +4016,11 @@ DESCRIPTION:Week 24: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W24\, Day 161\, 44%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260611@day-of-year-calendar
@@ -3082,6 +4037,11 @@ DESCRIPTION:Week 24: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W24\, Day 162\, 44%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260612@day-of-year-calendar
@@ -3098,6 +4058,11 @@ DESCRIPTION:Week 24: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W24\, Day 163\, 44%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260613@day-of-year-calendar
@@ -3114,6 +4079,11 @@ DESCRIPTION:Week 24: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W24\, Day 164\, 44%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260614@day-of-year-calendar
@@ -3130,6 +4100,11 @@ DESCRIPTION:Week 24: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W24\, Day 165\, 45%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260615@day-of-year-calendar
@@ -3146,6 +4121,11 @@ DESCRIPTION:Week 25: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W25\, Day 166\, 45%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260616@day-of-year-calendar
@@ -3162,6 +4142,11 @@ DESCRIPTION:Week 25: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W25\, Day 167\, 45%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260617@day-of-year-calendar
@@ -3178,6 +4163,11 @@ DESCRIPTION:Week 25: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W25\, Day 168\, 46%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260618@day-of-year-calendar
@@ -3194,6 +4184,11 @@ DESCRIPTION:Week 25: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W25\, Day 169\, 46%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260619@day-of-year-calendar
@@ -3210,6 +4205,11 @@ DESCRIPTION:Week 25: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W25\, Day 170\, 46%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260620@day-of-year-calendar
@@ -3226,6 +4226,11 @@ DESCRIPTION:Week 25: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W25\, Day 171\, 46%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260621@day-of-year-calendar
@@ -3242,6 +4247,11 @@ DESCRIPTION:Week 25: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W25\, Day 172\, 47%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260622@day-of-year-calendar
@@ -3258,6 +4268,11 @@ DESCRIPTION:Week 26: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W26\, Day 173\, 47%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260623@day-of-year-calendar
@@ -3274,6 +4289,11 @@ DESCRIPTION:Week 26: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W26\, Day 174\, 47%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260624@day-of-year-calendar
@@ -3290,6 +4310,11 @@ DESCRIPTION:Week 26: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W26\, Day 175\, 47%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260625@day-of-year-calendar
@@ -3306,6 +4331,11 @@ DESCRIPTION:Week 26: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W26\, Day 176\, 48%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260626@day-of-year-calendar
@@ -3322,6 +4352,11 @@ DESCRIPTION:Week 26: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W26\, Day 177\, 48%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260627@day-of-year-calendar
@@ -3338,6 +4373,11 @@ DESCRIPTION:Week 26: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W26\, Day 178\, 48%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260628@day-of-year-calendar
@@ -3354,6 +4394,11 @@ DESCRIPTION:Week 26: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W26\, Day 179\, 49%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260629@day-of-year-calendar
@@ -3370,6 +4415,11 @@ DESCRIPTION:Week 27: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W27\, Day 180\, 49%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260630@day-of-year-calendar
@@ -3386,6 +4436,11 @@ DESCRIPTION:Week 27: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  \n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W27\, Day 181\, 49%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260701@day-of-year-calendar
@@ -3402,6 +4457,11 @@ DESCRIPTION:Week 27: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W27\, Day 182\, 49%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260702@day-of-year-calendar
@@ -3419,6 +4479,11 @@ DESCRIPTION:Halfway through 2026\n\nWeek 27: 57% done\, 3 days left\n🔵
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W27\, Day 183\, 50%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260703@day-of-year-calendar
@@ -3435,6 +4500,11 @@ DESCRIPTION:Week 27: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W27\, Day 184\, 50%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260704@day-of-year-calendar
@@ -3451,6 +4521,11 @@ DESCRIPTION:Week 27: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W27\, Day 185\, 50%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260705@day-of-year-calendar
@@ -3467,6 +4542,11 @@ DESCRIPTION:Week 27: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W27\, Day 186\, 50%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260706@day-of-year-calendar
@@ -3483,6 +4563,11 @@ DESCRIPTION:Week 28: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W28\, Day 187\, 51%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260707@day-of-year-calendar
@@ -3499,6 +4584,11 @@ DESCRIPTION:Week 28: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W28\, Day 188\, 51%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260708@day-of-year-calendar
@@ -3515,6 +4605,11 @@ DESCRIPTION:Week 28: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W28\, Day 189\, 51%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260709@day-of-year-calendar
@@ -3531,6 +4626,11 @@ DESCRIPTION:Week 28: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W28\, Day 190\, 52%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260710@day-of-year-calendar
@@ -3547,6 +4647,11 @@ DESCRIPTION:Week 28: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W28\, Day 191\, 52%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260711@day-of-year-calendar
@@ -3563,6 +4668,11 @@ DESCRIPTION:Week 28: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W28\, Day 192\, 52%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260712@day-of-year-calendar
@@ -3579,6 +4689,11 @@ DESCRIPTION:Week 28: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W28\, Day 193\, 52%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260713@day-of-year-calendar
@@ -3595,6 +4710,11 @@ DESCRIPTION:Week 29: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W29\, Day 194\, 53%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260714@day-of-year-calendar
@@ -3611,6 +4731,11 @@ DESCRIPTION:Week 29: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W29\, Day 195\, 53%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260715@day-of-year-calendar
@@ -3627,6 +4752,11 @@ DESCRIPTION:Week 29: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W29\, Day 196\, 53%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260716@day-of-year-calendar
@@ -3643,6 +4773,11 @@ DESCRIPTION:Week 29: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W29\, Day 197\, 53%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260717@day-of-year-calendar
@@ -3659,6 +4794,11 @@ DESCRIPTION:Week 29: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W29\, Day 198\, 54%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260718@day-of-year-calendar
@@ -3675,6 +4815,11 @@ DESCRIPTION:Week 29: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W29\, Day 199\, 54%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260719@day-of-year-calendar
@@ -3692,6 +4837,11 @@ DESCRIPTION:200th day of 2026\n\nWeek 29: 100% done\, last day\n🔵🔵
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W29\, Day 200\, 54%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260720@day-of-year-calendar
@@ -3708,6 +4858,11 @@ DESCRIPTION:Week 30: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W30\, Day 201\, 55%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260721@day-of-year-calendar
@@ -3724,6 +4879,11 @@ DESCRIPTION:Week 30: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W30\, Day 202\, 55%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260722@day-of-year-calendar
@@ -3740,6 +4900,11 @@ DESCRIPTION:Week 30: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W30\, Day 203\, 55%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260723@day-of-year-calendar
@@ -3756,6 +4921,11 @@ DESCRIPTION:Week 30: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W30\, Day 204\, 55%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260724@day-of-year-calendar
@@ -3772,6 +4942,11 @@ DESCRIPTION:Week 30: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W30\, Day 205\, 56%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260725@day-of-year-calendar
@@ -3788,6 +4963,11 @@ DESCRIPTION:Week 30: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W30\, Day 206\, 56%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260726@day-of-year-calendar
@@ -3804,6 +4984,11 @@ DESCRIPTION:Week 30: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W30\, Day 207\, 56%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260727@day-of-year-calendar
@@ -3820,6 +5005,11 @@ DESCRIPTION:Week 31: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W31\, Day 208\, 56%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260728@day-of-year-calendar
@@ -3836,6 +5026,11 @@ DESCRIPTION:Week 31: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W31\, Day 209\, 57%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260729@day-of-year-calendar
@@ -3852,6 +5047,11 @@ DESCRIPTION:Week 31: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W31\, Day 210\, 57%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260730@day-of-year-calendar
@@ -3868,6 +5068,11 @@ DESCRIPTION:Week 31: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W31\, Day 211\, 57%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260731@day-of-year-calendar
@@ -3884,6 +5089,11 @@ DESCRIPTION:Week 31: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W31\, Day 212\, 58%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260801@day-of-year-calendar
@@ -3900,6 +5110,11 @@ DESCRIPTION:Week 31: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W31\, Day 213\, 58%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260802@day-of-year-calendar
@@ -3916,6 +5131,11 @@ DESCRIPTION:Week 31: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W31\, Day 214\, 58%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260803@day-of-year-calendar
@@ -3932,6 +5152,11 @@ DESCRIPTION:Week 32: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W32\, Day 215\, 58%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260804@day-of-year-calendar
@@ -3948,6 +5173,11 @@ DESCRIPTION:Week 32: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W32\, Day 216\, 59%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260805@day-of-year-calendar
@@ -3964,6 +5194,11 @@ DESCRIPTION:Week 32: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W32\, Day 217\, 59%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260806@day-of-year-calendar
@@ -3980,6 +5215,11 @@ DESCRIPTION:Week 32: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W32\, Day 218\, 59%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260807@day-of-year-calendar
@@ -3996,6 +5236,11 @@ DESCRIPTION:Week 32: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W32\, Day 219\, 60%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260808@day-of-year-calendar
@@ -4012,6 +5257,11 @@ DESCRIPTION:Week 32: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W32\, Day 220\, 60%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260809@day-of-year-calendar
@@ -4028,6 +5278,11 @@ DESCRIPTION:Week 32: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W32\, Day 221\, 60%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260810@day-of-year-calendar
@@ -4044,6 +5299,11 @@ DESCRIPTION:Week 33: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W33\, Day 222\, 60%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260811@day-of-year-calendar
@@ -4060,6 +5320,11 @@ DESCRIPTION:Week 33: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W33\, Day 223\, 61%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260812@day-of-year-calendar
@@ -4076,6 +5341,11 @@ DESCRIPTION:Week 33: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W33\, Day 224\, 61%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260813@day-of-year-calendar
@@ -4092,6 +5362,11 @@ DESCRIPTION:Week 33: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W33\, Day 225\, 61%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260814@day-of-year-calendar
@@ -4108,6 +5383,11 @@ DESCRIPTION:Week 33: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W33\, Day 226\, 61%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260815@day-of-year-calendar
@@ -4124,6 +5404,11 @@ DESCRIPTION:Week 33: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W33\, Day 227\, 62%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260816@day-of-year-calendar
@@ -4140,6 +5425,11 @@ DESCRIPTION:Week 33: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W33\, Day 228\, 62%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260817@day-of-year-calendar
@@ -4156,6 +5446,11 @@ DESCRIPTION:Week 34: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W34\, Day 229\, 62%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260818@day-of-year-calendar
@@ -4172,6 +5467,11 @@ DESCRIPTION:Week 34: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W34\, Day 230\, 63%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260819@day-of-year-calendar
@@ -4188,6 +5488,11 @@ DESCRIPTION:Week 34: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W34\, Day 231\, 63%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260820@day-of-year-calendar
@@ -4204,6 +5509,11 @@ DESCRIPTION:Week 34: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W34\, Day 232\, 63%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260821@day-of-year-calendar
@@ -4220,6 +5530,11 @@ DESCRIPTION:Week 34: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W34\, Day 233\, 63%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260822@day-of-year-calendar
@@ -4236,6 +5551,11 @@ DESCRIPTION:Week 34: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W34\, Day 234\, 64%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260823@day-of-year-calendar
@@ -4252,6 +5572,11 @@ DESCRIPTION:Week 34: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W34\, Day 235\, 64%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260824@day-of-year-calendar
@@ -4268,6 +5593,11 @@ DESCRIPTION:Week 35: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W35\, Day 236\, 64%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260825@day-of-year-calendar
@@ -4284,6 +5614,11 @@ DESCRIPTION:Week 35: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W35\, Day 237\, 64%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260826@day-of-year-calendar
@@ -4300,6 +5635,11 @@ DESCRIPTION:Week 35: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W35\, Day 238\, 65%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260827@day-of-year-calendar
@@ -4316,6 +5656,11 @@ DESCRIPTION:Week 35: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W35\, Day 239\, 65%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260828@day-of-year-calendar
@@ -4332,6 +5677,11 @@ DESCRIPTION:Week 35: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W35\, Day 240\, 65%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260829@day-of-year-calendar
@@ -4348,6 +5698,11 @@ DESCRIPTION:Week 35: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W35\, Day 241\, 66%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260830@day-of-year-calendar
@@ -4364,6 +5719,11 @@ DESCRIPTION:Week 35: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W35\, Day 242\, 66%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260831@day-of-year-calendar
@@ -4380,6 +5740,11 @@ DESCRIPTION:Week 36: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W36\, Day 243\, 66%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260901@day-of-year-calendar
@@ -4396,6 +5761,11 @@ DESCRIPTION:Week 36: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W36\, Day 244\, 66%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260902@day-of-year-calendar
@@ -4412,6 +5782,11 @@ DESCRIPTION:Week 36: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W36\, Day 245\, 67%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260903@day-of-year-calendar
@@ -4428,6 +5803,11 @@ DESCRIPTION:Week 36: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W36\, Day 246\, 67%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260904@day-of-year-calendar
@@ -4444,6 +5824,11 @@ DESCRIPTION:Week 36: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W36\, Day 247\, 67%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260905@day-of-year-calendar
@@ -4460,6 +5845,11 @@ DESCRIPTION:Week 36: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W36\, Day 248\, 67%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260906@day-of-year-calendar
@@ -4476,6 +5866,11 @@ DESCRIPTION:Week 36: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W36\, Day 249\, 68%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260907@day-of-year-calendar
@@ -4492,6 +5887,11 @@ DESCRIPTION:Week 37: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W37\, Day 250\, 68%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260908@day-of-year-calendar
@@ -4508,6 +5908,11 @@ DESCRIPTION:Week 37: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W37\, Day 251\, 68%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260909@day-of-year-calendar
@@ -4524,6 +5929,11 @@ DESCRIPTION:Week 37: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W37\, Day 252\, 69%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260910@day-of-year-calendar
@@ -4540,6 +5950,11 @@ DESCRIPTION:Week 37: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W37\, Day 253\, 69%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260911@day-of-year-calendar
@@ -4556,6 +5971,11 @@ DESCRIPTION:Week 37: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W37\, Day 254\, 69%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260912@day-of-year-calendar
@@ -4572,6 +5992,11 @@ DESCRIPTION:Week 37: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W37\, Day 255\, 69%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260913@day-of-year-calendar
@@ -4588,6 +6013,11 @@ DESCRIPTION:Week 37: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W37\, Day 256\, 70%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260914@day-of-year-calendar
@@ -4604,6 +6034,11 @@ DESCRIPTION:Week 38: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W38\, Day 257\, 70%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260915@day-of-year-calendar
@@ -4620,6 +6055,11 @@ DESCRIPTION:Week 38: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W38\, Day 258\, 70%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260916@day-of-year-calendar
@@ -4636,6 +6076,11 @@ DESCRIPTION:Week 38: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W38\, Day 259\, 70%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260917@day-of-year-calendar
@@ -4652,6 +6097,11 @@ DESCRIPTION:Week 38: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W38\, Day 260\, 71%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260918@day-of-year-calendar
@@ -4668,6 +6118,11 @@ DESCRIPTION:Week 38: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W38\, Day 261\, 71%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260919@day-of-year-calendar
@@ -4684,6 +6139,11 @@ DESCRIPTION:Week 38: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W38\, Day 262\, 71%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260920@day-of-year-calendar
@@ -4700,6 +6160,11 @@ DESCRIPTION:Week 38: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W38\, Day 263\, 72%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260921@day-of-year-calendar
@@ -4716,6 +6181,11 @@ DESCRIPTION:Week 39: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W39\, Day 264\, 72%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260922@day-of-year-calendar
@@ -4732,6 +6202,11 @@ DESCRIPTION:Week 39: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W39\, Day 265\, 72%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260923@day-of-year-calendar
@@ -4749,6 +6224,11 @@ DESCRIPTION:Final 100 days of 2026\n\nWeek 39: 42% done\, 4 days left\n🔵
  🔵🔵🔵🔵🔵🔵🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W39\, Day 266\, 72%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260924@day-of-year-calendar
@@ -4765,6 +6245,11 @@ DESCRIPTION:Week 39: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W39\, Day 267\, 73%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260925@day-of-year-calendar
@@ -4781,6 +6266,11 @@ DESCRIPTION:Week 39: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W39\, Day 268\, 73%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260926@day-of-year-calendar
@@ -4797,6 +6287,11 @@ DESCRIPTION:Week 39: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W39\, Day 269\, 73%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260927@day-of-year-calendar
@@ -4813,6 +6308,11 @@ DESCRIPTION:Week 39: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W39\, Day 270\, 73%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260928@day-of-year-calendar
@@ -4829,6 +6329,11 @@ DESCRIPTION:Week 40: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W40\, Day 271\, 74%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260929@day-of-year-calendar
@@ -4845,6 +6350,11 @@ DESCRIPTION:Week 40: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W40\, Day 272\, 74%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20260930@day-of-year-calendar
@@ -4861,6 +6371,11 @@ DESCRIPTION:Week 40: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🟠\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W40\, Day 273\, 74%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261001@day-of-year-calendar
@@ -4877,6 +6392,11 @@ DESCRIPTION:Week 40: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W40\, Day 274\, 75%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261002@day-of-year-calendar
@@ -4893,6 +6413,11 @@ DESCRIPTION:Week 40: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W40\, Day 275\, 75%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261003@day-of-year-calendar
@@ -4909,6 +6434,11 @@ DESCRIPTION:Week 40: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W40\, Day 276\, 75%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261004@day-of-year-calendar
@@ -4925,6 +6455,11 @@ DESCRIPTION:Week 40: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W40\, Day 277\, 75%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261005@day-of-year-calendar
@@ -4941,6 +6476,11 @@ DESCRIPTION:Week 41: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W41\, Day 278\, 76%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261006@day-of-year-calendar
@@ -4957,6 +6497,11 @@ DESCRIPTION:Week 41: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W41\, Day 279\, 76%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261007@day-of-year-calendar
@@ -4973,6 +6518,11 @@ DESCRIPTION:Week 41: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W41\, Day 280\, 76%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261008@day-of-year-calendar
@@ -4989,6 +6539,11 @@ DESCRIPTION:Week 41: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W41\, Day 281\, 76%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261009@day-of-year-calendar
@@ -5005,6 +6560,11 @@ DESCRIPTION:Week 41: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W41\, Day 282\, 77%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261010@day-of-year-calendar
@@ -5021,6 +6581,11 @@ DESCRIPTION:Week 41: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W41\, Day 283\, 77%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261011@day-of-year-calendar
@@ -5037,6 +6602,11 @@ DESCRIPTION:Week 41: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W41\, Day 284\, 77%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261012@day-of-year-calendar
@@ -5053,6 +6623,11 @@ DESCRIPTION:Week 42: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W42\, Day 285\, 78%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261013@day-of-year-calendar
@@ -5069,6 +6644,11 @@ DESCRIPTION:Week 42: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W42\, Day 286\, 78%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261014@day-of-year-calendar
@@ -5085,6 +6665,11 @@ DESCRIPTION:Week 42: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W42\, Day 287\, 78%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261015@day-of-year-calendar
@@ -5101,6 +6686,11 @@ DESCRIPTION:Week 42: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W42\, Day 288\, 78%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261016@day-of-year-calendar
@@ -5117,6 +6707,11 @@ DESCRIPTION:Week 42: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W42\, Day 289\, 79%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261017@day-of-year-calendar
@@ -5133,6 +6728,11 @@ DESCRIPTION:Week 42: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W42\, Day 290\, 79%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261018@day-of-year-calendar
@@ -5149,6 +6749,11 @@ DESCRIPTION:Week 42: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W42\, Day 291\, 79%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261019@day-of-year-calendar
@@ -5165,6 +6770,11 @@ DESCRIPTION:Week 43: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W43\, Day 292\, 80%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261020@day-of-year-calendar
@@ -5181,6 +6791,11 @@ DESCRIPTION:Week 43: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W43\, Day 293\, 80%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261021@day-of-year-calendar
@@ -5197,6 +6812,11 @@ DESCRIPTION:Week 43: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W43\, Day 294\, 80%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261022@day-of-year-calendar
@@ -5213,6 +6833,11 @@ DESCRIPTION:Week 43: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W43\, Day 295\, 80%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261023@day-of-year-calendar
@@ -5229,6 +6854,11 @@ DESCRIPTION:Week 43: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W43\, Day 296\, 81%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261024@day-of-year-calendar
@@ -5245,6 +6875,11 @@ DESCRIPTION:Week 43: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W43\, Day 297\, 81%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261025@day-of-year-calendar
@@ -5261,6 +6896,11 @@ DESCRIPTION:Week 43: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W43\, Day 298\, 81%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261026@day-of-year-calendar
@@ -5277,6 +6917,11 @@ DESCRIPTION:Week 44: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W44\, Day 299\, 81%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261027@day-of-year-calendar
@@ -5294,6 +6939,11 @@ DESCRIPTION:300th day of 2026\n\nWeek 44: 28% done\, 5 days left\n🔵🟠
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
  🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W44\, Day 300\, 82%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261028@day-of-year-calendar
@@ -5310,6 +6960,11 @@ DESCRIPTION:Week 44: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W44\, Day 301\, 82%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261029@day-of-year-calendar
@@ -5326,6 +6981,11 @@ DESCRIPTION:Week 44: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W44\, Day 302\, 82%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261030@day-of-year-calendar
@@ -5342,6 +7002,11 @@ DESCRIPTION:Week 44: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W44\, Day 303\, 83%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261031@day-of-year-calendar
@@ -5358,6 +7023,11 @@ DESCRIPTION:Week 44: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W44\, Day 304\, 83%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261101@day-of-year-calendar
@@ -5374,6 +7044,11 @@ DESCRIPTION:Week 44: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W44\, Day 305\, 83%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261102@day-of-year-calendar
@@ -5390,6 +7065,11 @@ DESCRIPTION:Week 45: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W45\, Day 306\, 83%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261103@day-of-year-calendar
@@ -5406,6 +7086,11 @@ DESCRIPTION:Week 45: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W45\, Day 307\, 84%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261104@day-of-year-calendar
@@ -5422,6 +7107,11 @@ DESCRIPTION:Week 45: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W45\, Day 308\, 84%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261105@day-of-year-calendar
@@ -5438,6 +7128,11 @@ DESCRIPTION:Week 45: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W45\, Day 309\, 84%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261106@day-of-year-calendar
@@ -5454,6 +7149,11 @@ DESCRIPTION:Week 45: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W45\, Day 310\, 84%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261107@day-of-year-calendar
@@ -5470,6 +7170,11 @@ DESCRIPTION:Week 45: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W45\, Day 311\, 85%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261108@day-of-year-calendar
@@ -5486,6 +7191,11 @@ DESCRIPTION:Week 45: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W45\, Day 312\, 85%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261109@day-of-year-calendar
@@ -5502,6 +7212,11 @@ DESCRIPTION:Week 46: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W46\, Day 313\, 85%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261110@day-of-year-calendar
@@ -5518,6 +7233,11 @@ DESCRIPTION:Week 46: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W46\, Day 314\, 86%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261111@day-of-year-calendar
@@ -5534,6 +7254,11 @@ DESCRIPTION:Week 46: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W46\, Day 315\, 86%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261112@day-of-year-calendar
@@ -5550,6 +7275,11 @@ DESCRIPTION:Week 46: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W46\, Day 316\, 86%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261113@day-of-year-calendar
@@ -5566,6 +7296,11 @@ DESCRIPTION:Week 46: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W46\, Day 317\, 86%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261114@day-of-year-calendar
@@ -5582,6 +7317,11 @@ DESCRIPTION:Week 46: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W46\, Day 318\, 87%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261115@day-of-year-calendar
@@ -5598,6 +7338,11 @@ DESCRIPTION:Week 46: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W46\, Day 319\, 87%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261116@day-of-year-calendar
@@ -5614,6 +7359,11 @@ DESCRIPTION:Week 47: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W47\, Day 320\, 87%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261117@day-of-year-calendar
@@ -5630,6 +7380,11 @@ DESCRIPTION:Week 47: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W47\, Day 321\, 87%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261118@day-of-year-calendar
@@ -5646,6 +7401,11 @@ DESCRIPTION:Week 47: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W47\, Day 322\, 88%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261119@day-of-year-calendar
@@ -5662,6 +7422,11 @@ DESCRIPTION:Week 47: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W47\, Day 323\, 88%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261120@day-of-year-calendar
@@ -5678,6 +7443,11 @@ DESCRIPTION:Week 47: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W47\, Day 324\, 88%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261121@day-of-year-calendar
@@ -5694,6 +7464,11 @@ DESCRIPTION:Week 47: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W47\, Day 325\, 89%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261122@day-of-year-calendar
@@ -5710,6 +7485,11 @@ DESCRIPTION:Week 47: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W47\, Day 326\, 89%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261123@day-of-year-calendar
@@ -5726,6 +7506,11 @@ DESCRIPTION:Week 48: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W48\, Day 327\, 89%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261124@day-of-year-calendar
@@ -5742,6 +7527,11 @@ DESCRIPTION:Week 48: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W48\, Day 328\, 89%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261125@day-of-year-calendar
@@ -5758,6 +7548,11 @@ DESCRIPTION:Week 48: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W48\, Day 329\, 90%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261126@day-of-year-calendar
@@ -5774,6 +7569,11 @@ DESCRIPTION:Week 48: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W48\, Day 330\, 90%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261127@day-of-year-calendar
@@ -5790,6 +7590,11 @@ DESCRIPTION:Week 48: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W48\, Day 331\, 90%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261128@day-of-year-calendar
@@ -5806,6 +7611,11 @@ DESCRIPTION:Week 48: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W48\, Day 332\, 90%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261129@day-of-year-calendar
@@ -5822,6 +7632,11 @@ DESCRIPTION:Week 48: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W48\, Day 333\, 91%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261130@day-of-year-calendar
@@ -5838,6 +7653,11 @@ DESCRIPTION:Week 49: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 334\, 91%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261201@day-of-year-calendar
@@ -5854,6 +7674,11 @@ DESCRIPTION:Week 49: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 335\, 91%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261202@day-of-year-calendar
@@ -5870,6 +7695,11 @@ DESCRIPTION:Week 49: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 336\, 92%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261203@day-of-year-calendar
@@ -5886,6 +7716,11 @@ DESCRIPTION:Week 49: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 337\, 92%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261204@day-of-year-calendar
@@ -5902,6 +7737,11 @@ DESCRIPTION:Week 49: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 338\, 92%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261205@day-of-year-calendar
@@ -5918,6 +7758,11 @@ DESCRIPTION:Week 49: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 339\, 92%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261206@day-of-year-calendar
@@ -5934,6 +7779,11 @@ DESCRIPTION:Week 49: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W49\, Day 340\, 93%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261207@day-of-year-calendar
@@ -5950,6 +7800,11 @@ DESCRIPTION:Week 50: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 341\, 93%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261208@day-of-year-calendar
@@ -5966,6 +7821,11 @@ DESCRIPTION:Week 50: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 342\, 93%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261209@day-of-year-calendar
@@ -5982,6 +7842,11 @@ DESCRIPTION:Week 50: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 343\, 93%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261210@day-of-year-calendar
@@ -5998,6 +7863,11 @@ DESCRIPTION:Week 50: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 344\, 94%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261211@day-of-year-calendar
@@ -6014,6 +7884,11 @@ DESCRIPTION:Week 50: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 345\, 94%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261212@day-of-year-calendar
@@ -6030,6 +7905,11 @@ DESCRIPTION:Week 50: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 346\, 94%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261213@day-of-year-calendar
@@ -6046,6 +7926,11 @@ DESCRIPTION:Week 50: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W50\, Day 347\, 95%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261214@day-of-year-calendar
@@ -6062,6 +7947,11 @@ DESCRIPTION:Week 51: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 348\, 95%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261215@day-of-year-calendar
@@ -6078,6 +7968,11 @@ DESCRIPTION:Week 51: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 349\, 95%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261216@day-of-year-calendar
@@ -6094,6 +7989,11 @@ DESCRIPTION:Week 51: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 350\, 95%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261217@day-of-year-calendar
@@ -6110,6 +8010,11 @@ DESCRIPTION:Week 51: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 351\, 96%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261218@day-of-year-calendar
@@ -6126,6 +8031,11 @@ DESCRIPTION:Week 51: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 352\, 96%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261219@day-of-year-calendar
@@ -6142,6 +8052,11 @@ DESCRIPTION:Week 51: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 353\, 96%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261220@day-of-year-calendar
@@ -6158,6 +8073,11 @@ DESCRIPTION:Week 51: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W51\, Day 354\, 96%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261221@day-of-year-calendar
@@ -6174,6 +8094,11 @@ DESCRIPTION:Week 52: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 355\, 97%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261222@day-of-year-calendar
@@ -6190,6 +8115,11 @@ DESCRIPTION:Week 52: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 356\, 97%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261223@day-of-year-calendar
@@ -6206,6 +8136,11 @@ DESCRIPTION:Week 52: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 357\, 97%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261224@day-of-year-calendar
@@ -6222,6 +8157,11 @@ DESCRIPTION:Week 52: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 358\, 98%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261225@day-of-year-calendar
@@ -6238,6 +8178,11 @@ DESCRIPTION:Week 52: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 359\, 98%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261226@day-of-year-calendar
@@ -6254,6 +8199,11 @@ DESCRIPTION:Week 52: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 360\, 98%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261227@day-of-year-calendar
@@ -6270,6 +8220,11 @@ DESCRIPTION:Week 52: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W52\, Day 361\, 98%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261228@day-of-year-calendar
@@ -6286,6 +8241,11 @@ DESCRIPTION:Week 53: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W53\, Day 362\, 99%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261229@day-of-year-calendar
@@ -6302,6 +8262,11 @@ DESCRIPTION:Week 53: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W53\, Day 363\, 99%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261230@day-of-year-calendar
@@ -6318,6 +8283,11 @@ DESCRIPTION:Week 53: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W53\, Day 364\, 99%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20261231@day-of-year-calendar
@@ -6334,6 +8304,11 @@ DESCRIPTION:Week 53: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n
  🔵🔵🔵🔵🔵🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵
  🔵\n🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🟠
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W53\, Day 365\, 100%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270101@day-of-year-calendar
@@ -6351,6 +8326,11 @@ DESCRIPTION:First day of 2027\n\nWeek 53 (2026): 71% done\, 2 days left\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W53\, Day 1\, 0%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270102@day-of-year-calendar
@@ -6367,6 +8347,11 @@ DESCRIPTION:Week 53 (2026): 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠
  🔘🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W53\, Day 2\, 0%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270103@day-of-year-calendar
@@ -6383,6 +8368,11 @@ DESCRIPTION:Week 53 (2026): 100% done\, last day\n🔵🔵🔵🔵🔵🔵
  🔘🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W53\, Day 3\, 0%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270104@day-of-year-calendar
@@ -6399,6 +8389,11 @@ DESCRIPTION:Week 1: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 4\, 1%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270105@day-of-year-calendar
@@ -6415,6 +8410,11 @@ DESCRIPTION:Week 1: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 5\, 1%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270106@day-of-year-calendar
@@ -6431,6 +8431,11 @@ DESCRIPTION:Week 1: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 6\, 1%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270107@day-of-year-calendar
@@ -6447,6 +8452,11 @@ DESCRIPTION:Week 1: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 7\, 1%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270108@day-of-year-calendar
@@ -6463,6 +8473,11 @@ DESCRIPTION:Week 1: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 8\, 2%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270109@day-of-year-calendar
@@ -6479,6 +8494,11 @@ DESCRIPTION:Week 1: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 9\, 2%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270110@day-of-year-calendar
@@ -6495,6 +8515,11 @@ DESCRIPTION:Week 1: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nJ
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W1\, Day 10\, 2%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270111@day-of-year-calendar
@@ -6511,6 +8536,11 @@ DESCRIPTION:Week 2: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 11\, 3%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270112@day-of-year-calendar
@@ -6527,6 +8557,11 @@ DESCRIPTION:Week 2: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 12\, 3%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270113@day-of-year-calendar
@@ -6543,6 +8578,11 @@ DESCRIPTION:Week 2: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 13\, 3%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270114@day-of-year-calendar
@@ -6559,6 +8599,11 @@ DESCRIPTION:Week 2: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 14\, 3%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270115@day-of-year-calendar
@@ -6575,6 +8620,11 @@ DESCRIPTION:Week 2: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 15\, 4%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270116@day-of-year-calendar
@@ -6591,6 +8641,11 @@ DESCRIPTION:Week 2: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 16\, 4%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270117@day-of-year-calendar
@@ -6607,6 +8662,11 @@ DESCRIPTION:Week 2: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nJ
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W2\, Day 17\, 4%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270118@day-of-year-calendar
@@ -6623,6 +8683,11 @@ DESCRIPTION:Week 3: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 18\, 4%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270119@day-of-year-calendar
@@ -6639,6 +8704,11 @@ DESCRIPTION:Week 3: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 19\, 5%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270120@day-of-year-calendar
@@ -6655,6 +8725,11 @@ DESCRIPTION:Week 3: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 20\, 5%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270121@day-of-year-calendar
@@ -6671,6 +8746,11 @@ DESCRIPTION:Week 3: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 21\, 5%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270122@day-of-year-calendar
@@ -6687,6 +8767,11 @@ DESCRIPTION:Week 3: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 22\, 6%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270123@day-of-year-calendar
@@ -6703,6 +8788,11 @@ DESCRIPTION:Week 3: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 23\, 6%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270124@day-of-year-calendar
@@ -6719,6 +8809,11 @@ DESCRIPTION:Week 3: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nJ
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W3\, Day 24\, 6%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270125@day-of-year-calendar
@@ -6735,6 +8830,11 @@ DESCRIPTION:Week 4: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 25\, 6%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270126@day-of-year-calendar
@@ -6751,6 +8851,11 @@ DESCRIPTION:Week 4: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 26\, 7%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270127@day-of-year-calendar
@@ -6767,6 +8872,11 @@ DESCRIPTION:Week 4: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 27\, 7%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270128@day-of-year-calendar
@@ -6783,6 +8893,11 @@ DESCRIPTION:Week 4: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 28\, 7%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270129@day-of-year-calendar
@@ -6799,6 +8914,11 @@ DESCRIPTION:Week 4: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 29\, 7%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270130@day-of-year-calendar
@@ -6815,6 +8935,11 @@ DESCRIPTION:Week 4: 85% done\, 1 day left\n🔵🔵🔵🔵🔵🟠🔘\n\n
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 30\, 8%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270131@day-of-year-calendar
@@ -6831,6 +8956,11 @@ DESCRIPTION:Week 4: 100% done\, last day\n🔵🔵🔵🔵🔵🔵🟠\n\nJ
  🔘🔘🔘🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
  🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W4\, Day 31\, 8%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270201@day-of-year-calendar
@@ -6847,6 +8977,11 @@ DESCRIPTION:Week 5: 14% done\, 6 days left\n🟠🔘🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 32\, 8%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270202@day-of-year-calendar
@@ -6863,6 +8998,11 @@ DESCRIPTION:Week 5: 28% done\, 5 days left\n🔵🟠🔘🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 33\, 9%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270203@day-of-year-calendar
@@ -6879,6 +9019,11 @@ DESCRIPTION:Week 5: 42% done\, 4 days left\n🔵🔵🟠🔘🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 34\, 9%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270204@day-of-year-calendar
@@ -6895,6 +9040,11 @@ DESCRIPTION:Week 5: 57% done\, 3 days left\n🔵🔵🔵🟠🔘🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 35\, 9%
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doy-20270205@day-of-year-calendar
@@ -6911,5 +9061,10 @@ DESCRIPTION:Week 5: 71% done\, 2 days left\n🔵🔵🔵🔵🟠🔘🔘\n\
  🔘🔘🔘🔘\n🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘\n
  🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘🔘
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:W5\, Day 36\, 9%
+END:VALARM
 END:VEVENT
 END:VCALENDAR
