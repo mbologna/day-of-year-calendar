@@ -67,6 +67,17 @@ def test_calendar_name_is_fixed():
     assert "X-WR-CALNAME:📅 Day of Year\r\n" in feed
 
 
+def test_every_event_alerts_at_nine_with_its_title():
+    feed = render_calendar(dt.date(2026, 5, 4), dt.datetime(2026, 5, 4, tzinfo=dt.UTC))
+    events = feed.split("BEGIN:VEVENT\r\n")[1:]
+    assert all(e.count("BEGIN:VALARM\r\n") == 1 for e in events)
+    assert all("TRIGGER:PT9H\r\n" in e for e in events)
+    assert (
+        "BEGIN:VALARM\r\nACTION:DISPLAY\r\nTRIGGER:PT9H\r\n"
+        "DESCRIPTION:W19\\, Day 124\\, 33%\r\nEND:VALARM\r\nEND:VEVENT\r\n"
+    ) in feed
+
+
 def test_build_honours_the_timezone_option(site):
     feed, _ = site("--timezone", "America/New_York")
     assert "X-WR-TIMEZONE:America/New_York\r\n" in feed

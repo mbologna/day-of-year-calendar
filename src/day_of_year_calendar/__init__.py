@@ -20,6 +20,7 @@ DEFAULT_TIMEZONE = "Europe/Rome"
 WINDOW_DAYS = 400
 PAST_DAYS = 30
 REFRESH_HOURS = 24  # the refresh hint in the feed
+ALERT_HOURS = 9  # each event's alarm, in hours from its day's midnight
 
 CALENDAR_TITLE = "📅 Day of Year"
 CALENDAR_DESC = "This week, month, quarter and year: how far through each, as dots and percentages."
@@ -302,6 +303,12 @@ def render_calendar(today: dt.date, now: dt.datetime, timezone: str = DEFAULT_TI
             fold_line("SUMMARY:" + escape_text(event_summary(d))),
             format_description(event_description(d)),
             "TRANSP:TRANSPARENT\r\n",
+            # Subscribed events can't be edited, so the feed sets their alert
+            "BEGIN:VALARM\r\n",
+            "ACTION:DISPLAY\r\n",
+            f"TRIGGER:PT{ALERT_HOURS}H\r\n",
+            fold_line("DESCRIPTION:" + escape_text(event_summary(d))),
+            "END:VALARM\r\n",
             "END:VEVENT\r\n",
         ]
         current += one_day

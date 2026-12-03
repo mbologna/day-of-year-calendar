@@ -51,10 +51,13 @@ def description_days() -> Iterator[dt.date]:
 
 
 def description_lines(ics: str) -> list[str]:
-    """The lines of every DESCRIPTION, unfolded and unescaped."""
+    """The lines of every event's DESCRIPTION, unfolded and unescaped: an
+    alarm's repeats the event's title, which the apps draw as a title."""
     lines = []
+    alarm = False
     for line in ics.replace("\r\n ", "").split("\r\n"):
-        if line.startswith("DESCRIPTION:"):
+        alarm = (alarm or line == "BEGIN:VALARM") and line != "END:VALARM"
+        if line.startswith("DESCRIPTION:") and not alarm:
             value = line.removeprefix("DESCRIPTION:")
             for escaped, plain in (("\\n", "\n"), ("\\,", ","), ("\\;", ";"), ("\\\\", "\\")):
                 value = value.replace(escaped, plain)
