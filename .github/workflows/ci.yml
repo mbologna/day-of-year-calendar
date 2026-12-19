@@ -27,7 +27,7 @@ permissions:
 
 jobs:
   python:
-    uses: mbologna/.github/.github/workflows/python-ci.yml@748b389382419bad027a3e2128e4089b3cae0120 # main
+    uses: mbologna/.github/.github/workflows/python-ci.yml@945be30d8242a1334406ae17a9d7223d4ab8ef3d # main
     with:
       python_version: "3.15"
       enable_codecov: false
@@ -40,7 +40,7 @@ jobs:
     # contents: push the tag and create the Release.
     permissions:
       contents: write
-    uses: mbologna/.github/.github/workflows/auto-release.yml@748b389382419bad027a3e2128e4089b3cae0120 # main
+    uses: mbologna/.github/.github/workflows/auto-release.yml@945be30d8242a1334406ae17a9d7223d4ab8ef3d # main
     with:
       strategy: conventional
       dispatch_tag_build: false
