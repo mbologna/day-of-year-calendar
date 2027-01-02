@@ -27,7 +27,7 @@ permissions:
 
 jobs:
   python:
-    uses: mbologna/.github/.github/workflows/python-ci.yml@146e891786c8970c9b79a9df0a5d87ae47964334 # main
+    uses: mbologna/.github/.github/workflows/python-ci.yml@146631c28013cd89b04d51919418acdf172473f2 # main
     with:
       python_version: "3.15"
       enable_codecov: false
@@ -40,7 +40,7 @@ jobs:
     # contents: push the tag and create the Release.
     permissions:
       contents: write
-    uses: mbologna/.github/.github/workflows/auto-release.yml@146e891786c8970c9b79a9df0a5d87ae47964334 # main
+    uses: mbologna/.github/.github/workflows/auto-release.yml@146631c28013cd89b04d51919418acdf172473f2 # main
     with:
       strategy: conventional
       dispatch_tag_build: false
@@ -59,7 +59,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          version: "0.13.17"
+          version: "0.14.0"
           python-version: "3.15"
 
       # "Today" is the current date in Europe/Rome.
@@ -102,7 +102,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          version: "0.13.17"
+          version: "0.14.0"
           python-version: "3.15"
 
       - name: Fail if the published feed is older than 8 days
